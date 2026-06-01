@@ -1,0 +1,93 @@
+$random spookyspectre/sight { SpctSee1 SpctSee2 }
+
+SpctSee1 SpctSee1
+SpctSee2 SpctSee2
+
+$random spookyspectre/pain { SpctHrt1 SpctHrt2 }
+
+SpctHrt1 SpctHrt1
+SpctHrt2 SpctHrt2
+
+$random spookyspectre/death { SpctDie1 SpctDie2 }
+
+SpctDie1 SpctDie1
+SpctDie2 SpctDie2
+
+$random spookyspectre/active { SpctAct1 SpctAct2 }
+
+SpctAct1 SpctAct1
+SpctAct2 SpctAct2
+
+spookyspectre/attack SpctAttk
+
+weapons/skullgunfire	SkulFire
+weapons/skullgunloop	SkulLoop
+
+$random weapons/skullgunstop	{ SkulStp1 SkulStp2 SkulStp3 }
+
+SkulStp1 SkulStp1
+SkulStp2 SkulStp2
+SkulStp3 SkulStp3
+
+annihilator/fire	AnniFire
+
+annihilator/open	AnniOpen
+annihilator/close	AnniShut
+
+$random DWizard/See		{ WizSee1 WizSee2 }
+
+WizSee1 WizSee1
+WizSee2 WizSee2
+
+$random DWizard/Pain	{ WizPain1 WizPain2 WizPain3 }
+
+WizPain1 WizPain1
+WizPain2 WizPain2
+WizPain3 WizPain3
+
+$random DWizard/Death	{ WizDie1 WizDie2 }
+
+WizDie1 WizDie1
+WizDie2 WizDie2
+
+$random DWizard/Active	{ WizAct1 WizAct2 WizAct3 }
+
+WizAct1 WizAct1
+WizAct2 WizAct2
+WizAct3 WizAct3
+
+WDProj/Fire			DWPRJFIR
+$limit WDProj/Fire 0
+WDProj/Xplode		DWPRJXPL
+$limit WDProj/Xplode 0
+
+$random skeleton/sight	{ SkelSee1 SkelSee2 SkelSee3 }
+
+SkelSee1 SkelSee1
+SkelSee2 SkelSee2
+SkelSee3 SkelSee3
+
+$random skeleton/pain	{ SkelPai1 SkelPai2 SkelPai3 }
+
+SkelPai1 SkelPai1
+SkelPai2 SkelPai2
+SkelPai3 SkelPai3
+
+$random skeleton/active	{ SkelAct1 SkelAct2 SkelAct3 }
+
+SkelAct1 SkelAct1
+SkelAct2 SkelAct2
+SkelAct3 SkelAct3
+
+$random skeleton/death	{ SkelDie1 SkelDie2 SkelDie3 }
+
+SkelDie1 SkelDie1
+SkelDie2 SkelDie2
+SkelDie3 SkelDie3
+
+$random skeleton/step	{ SkelStp1 SkelStp2 SkelStp3 SkelStp4 }
+
+SkelStp1 SkelStp1
+SkelStp2 SkelStp2
+SkelStp3 SkelStp3
+SkelStp4 SkelStp4

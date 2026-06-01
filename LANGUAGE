@@ -1,0 +1,400 @@
+[enu default]
+
+SECRETMESSAGE = "Secret revealed!";
+
+QUITMSG = "Who are you, and why are you in my executable?";
+QUITMSG1 = "We replaced all of the quit messages, including this one!";
+QUITMSG2 = "If you press Y to quit, I will summon Satan all over your motherboard!";
+QUITMSG3 = "Press Y to die instantly!";
+QUITMSG4 = "Fact: If a French guy traveled to Minnesota, stopped up in Canada, then got hit by a car, he may die.";
+QUITMSG5 = "Why couldn't a boxer tell a joke after losing a match? Well, his opponent already beat him to the punch.";
+QUITMSG6 = "I planted a bomb in your Y key. You don't wanna press it, just trust me.";
+QUITMSG7 = "From where you're quitting, this must seem like an 18 karat run of bad luck... Truth is, Y quit the game from the start.";
+QUITMSG8 = "No, this does not work with Brutal Doom.";
+QUITMSG9 = "Hey, Walbur, can we say 'fuck' in the game?";
+QUITMSG10 = "Where do you think you're going?";
+QUITMSG11 = "Press Y to be cursed with Forbidden Knowledge!";
+QUITMSG12 = "Hey, did you hear Shawn's Got the Shotgun? It was pretty Sinister, I was Waiting for Romero to Play so I could warn him, but he was too Deep into the Code, so I ended up having to call Donna to the Rescue before he got Into Sandy's City.";
+QUITMSG13 = "Game over, yeeeeeah!";
+QUITMSG14 = "Rest in PIECES!";
+
+STSTR_MUS = "Next track, please!";
+STSTR_NOMUS = "That record is broken!";
+STSTR_DQDON = "You are God!";
+STSTR_DQDOFF = "You are no longer God!";
+STSTR_NCON = "Ghost Mode ON";
+STSTR_NCOFF = "Ghost Mode OFF";
+STSTR_CLEV = "World Hop Initiated";
+TXT_DEFAULTPICKUPMSG = "You got... Something.";
+
+//Cast list.
+CC_ZOMBIE = "Rookie";
+CC_SHOTGUN = "Riot Sergeant";
+CC_HEAVY = "Soldier";
+CC_IMP = "Plasma Unit";
+CC_DEMON = "Shock Trooper";
+CC_LOST = "Hawk";
+CC_CACO = "Satellite";
+CC_HELL = "Laser Gunner";
+CC_BARON = "Enforcer";
+CC_ARACH = "Zombie Tank";
+CC_PAIN = "Medic Bot";
+CC_REVEN = "Experiment";
+CC_MANCU = "Missile Tank";
+CC_ARCH = "Digitized God";
+CC_SPIDER = "Kronos";
+CC_CYBER = "Hades";
+CC_HERO = "Evader";
+
+OPTMNU_NASHGORE = "Customize NashGore NEXT";
+
+NASHGOREMNU_TITLE = "NashGore NEXT Options";
+
+NASHGOREMNU_BLOOD_TITLE = "Blood Options";
+NASHGOREMNU_GIB_TITLE = "Gib Options";
+NASHGOREMNU_MISC_TITLE = "Misc Options";
+NASHGOREMNU_CONTROLS_TITLE = "Controls";
+
+NASHGOREMNU_BLOOD_TYPE = "Blood type";
+NASHGOREMNU_BLOOD_AMOUNT = "Blood amount";
+NASHGOREMNU_BLOOD_SPRITES = "Blood spot type";
+NASHGOREMNU_BLOOD_SPURTS = "Blood spurts";
+
+NASHGOREMNU_GIB_TYPE = "Gib type";
+NASHGOREMNU_GIB_AMOUNT = "Gib amount";
+
+NASHGOREMNU_MISC_UNINSTALL = "Uninstall";
+NASHGOREMNU_MISC_CLEARGORENOW = "Clear gore now";
+NASHGOREMNU_MISC_PERMAGORE = "Permanent gore";
+NASHGOREMNU_MISC_MAXGORE = "Max gore objects";
+NASHGOREMNU_MISC_CORPSEBLOOD = "Corpse blood";
+NASHGOREMNU_MISC_BLOODTRAIL = "Blood trail";
+NASHGOREMNU_MISC_FOOTPRINTS = "Footprints";
+NASHGOREMNU_MISC_FOOTPRINTTYPE = "Footprint type";
+NASHGOREMNU_MISC_DEATHFLIP = "Flip death sprite";
+NASHGOREMNU_MISC_SQUISH = "Squish effect";
+NASHGOREMNU_MISC_ICEDEATH = "Ice effects";
+NASHGOREMNU_MISC_SPLAT = "Fall splat";
+NASHGOREMNU_MISC_GIBCORPSE = "Gibbable corpses";
+NASHGOREMNU_MISC_PRECISEFLOATCHECK = "Precise float check";
+NASHGOREMNU_MISC_SLAUGHTERMAP = "Slaughtermap mode";
+
+NASHGOREMNU_SOUND_BLOODIMPACTVOLUME = "Blood impact volume";
+
+NASHGOREMNU_CONTROLS_CLEARGORE = "Clear gore effects";
+
+// Generic reusable labels
+NASHGOREMNU_ENABLED = "Enabled";
+NASHGOREMNU_DEFAULT = "Default";
+NASHGOREMNU_VANILLA = "Vanilla";
+NASHGOREMNU_REALISTIC = "Realistic";
+
+// Specific labels
+NASHGOREMNU_BLOOD_TYPE_CLASSIC = "Classic";
+NASHGOREMNU_GIB_TYPE_NOSTICKYGIBS = "No wall & ceiling gibs";
+NASHGOREMNU_BLOOD_SPRITE_DECALS = "Decals";
+NASHGOREMNU_BLOOD_SPRITE_SPRITES = "Sprites";
+NASHGOREMNU_FOOTPRINT_TYPE_TREADEDBOOTS = "Treaded boots";
+NASHGOREMNU_FOOTPRINT_TYPE_GENERICSHOES = "Generic shoes";
+NASHGOREMNU_FOOTPRINT_TYPE_BAREFOOTHUMAN = "Bare foot (human)";
+
+// Help text
+NASHGOREMNU_HELPTEXT_BLOOD_TYPE = "Hitscan blood effect type.";
+NASHGOREMNU_HELPTEXT_BLOOD_AMOUNT = "Blood amount multiplier. May cause performance issues at higher values.";
+NASHGOREMNU_HELPTEXT_BLOOD_SPRITES = "Use decals or sprites for blood spots.";
+NASHGOREMNU_HELPTEXT_BLOOD_SPURTS = "Enables blood spurts on corpses.";
+NASHGOREMNU_HELPTEXT_GIB_TYPE = "Gib effect type.";
+NASHGOREMNU_HELPTEXT_GIB_AMOUNT = "Gib amount multiplier. May cause performance issues at higher values.";
+NASHGOREMNU_HELPTEXT_MISC_MAXGORE = "Maximum number of blood & gore objects to spawn.";
+NASHGOREMNU_HELPTEXT_MISC_PERMAGORE = "Gore objects stay permanently. May cause performance issues during extended play sessions.";
+NASHGOREMNU_HELPTEXT_MISC_CORPSEBLOOD = "Enables blood pools under corpses.";
+NASHGOREMNU_HELPTEXT_MISC_BLOODTRAIL = "Enables a trail of blood under sliding corpses.";
+NASHGOREMNU_HELPTEXT_MISC_FOOTPRINTS = "Enables bloody footprints.";
+NASHGOREMNU_HELPTEXT_MISC_FOOTPRINTTYPE = "Footprint texture type.";
+NASHGOREMNU_HELPTEXT_MISC_DEATHFLIP = "Randomly flip corpses horizontally.";
+NASHGOREMNU_HELPTEXT_MISC_SQUISH = "Enables squishy flesh when corpses are crushed.";
+NASHGOREMNU_HELPTEXT_MISC_ICEDEATH = "Enhanced effects upon breaking a frozen enemy.";
+NASHGOREMNU_HELPTEXT_MISC_SPLAT = "Enables a splat effect when corpses fall from a tall height.";
+NASHGOREMNU_HELPTEXT_MISC_GIBCORPSE = "Enables gibbable corpses. Gibbed corpses will be removed permanently and cannot be resurrected by the Arch-Vile.";
+NASHGOREMNU_HELPTEXT_MISC_PRECISEFLOATCHECK = "Enables a better algorithm for checking blood splats that hang over ledges. May cause severe performance issues on moving platforms.";
+NASHGOREMNU_HELPTEXT_MISC_SLAUGHTERMAP = "Enable slaughtermap optimization. Monsters beyond a certain distance will be exempt from NashGore enhancements. Useful for maps with high monster counts.";
+NASHGOREMNU_HELPTEXT_SOUND_BLOODIMPACTVOLUME = "Volume of blood impacts.";
+NASHGOREMNU_HELPTEXT_MISC_CLEARGORENOW = "Removes all gore objects and wall decals immediately.";
+NASHGOREMNU_HELPTEXT_MISC_UNINSTALL = "Safely deactivates NashGore NEXT.";
+
+NASHGOREMNU_HELPTEXT_CONTROLS_CLEARGORE = "Keybind to remove all gore objects and wall decals.";
+
+NASHGORE_MSG_UNINSTALL_SUCCESS =
+	"NashGore NEXT has been uninstalled successfully."
+	"\n\n"
+	"Please save your game into a new slot before updating or removing the mod."
+	"\n\n"
+	"Be sure that all combat is completely inactive before making a new saved game."
+	"\n\n"
+	"Do not attempt to operate the NashGore options menu after uninstallation.";
+
+//===========================================================================
+//
+// Exit Texts
+//
+//===========================================================================
+
+
+E1TEXT =
+	"Once you beat the big badasses and\n"
+	"clean out the moon base you're supposed\n"
+	"to win, aren't you? Aren't you? Where's\n"
+	"your fat reward and ticket home? What\n"
+	"the hell is this? It's not supposed to\n"
+	"end this way!\n"
+	"\n"
+	"It stinks like rotten meat, but looks\n"
+	"like the lost Deimos base.  Looks like\n"
+	"you're stuck on The Shores of Hell.\n"
+	"The only way out is through.\n"
+	"\n"
+	"To continue the DOOM experience, play\n"
+	"The Shores of Hell and its amazing\n"
+	"sequel, Inferno!\n";
+E2TEXT =
+	"You've done it! The armor-clad general\n"
+	"that ruled the lost Deimos\n"
+	"moon base has been slain and you\n"
+	"are triumphant! But ... where are\n"
+	"you? You clamber to the edge of the\n"
+	"moon and look down to see the awful\n"
+	"truth.\n"
+	"\n"
+	"Deimos floats above Hell itself!\n"
+	"Looks like the Federation embarked on\n"
+	"another one of their classified expeditions...\n"
+	"\n"
+	"This time, it's in mankind's worst nightmares.\n"
+	"\n"
+	"You've never heard of anyone escaping\n"
+	"from Hell, but you'll make the bastards\n"
+	"sorry they ever heard of you! Quickly,\n"
+	"you rappel down to  the surface of\n"
+	"Hell.\n"
+	"\n"
+	"Now, it's on to the final chapter of\n"
+	"DOOM! -- Inferno.";
+E3TEXT =
+	"The loathsome sentient tank that\n"
+	"spearheaded the invasion of the moon\n"
+	"bases and caused so much death has had\n"
+	"its ass kicked for all time. Even hiding away\n"
+	"in Hell couldn't keep it safe from you.\n"
+	"\n"
+	"A slipgate opens nearby, and you enter.\n"
+	"You've proven too tough for the Federation to\n"
+	"contain, and now at last they play\n"
+	"fair -- for you emerge from the door\n"
+	"to see the green fields of Earth!\n"
+	"Home at last.\n"
+	"\n"
+	"You wonder what's been happening on\n"
+	"Earth while you were waging your one-man\n"
+	"war. It's good that their presence on Earth\n"
+	"has been reduced to sinders, who knows what\n"
+	"they would've done for your homecoming party...";
+E4TEXT =
+	"The top brass of the F.A.F. must have sent forth\n"
+	"their legions of troops before your\n"
+	"final confrontation with that terrible\n"
+	"robot freakshow of theirs. But you stepped forward\n"
+	"and brought forth hellfire and suffering\n"
+	"upon their platoons as a true hero\n"
+	"would in the face of something so evil.\n"
+	"\n"
+	"Besides, someone was gonna pay for what\n"
+	"happened to your friends at home.\n"
+	"\n"
+	"But now, you see spread before you more\n"
+	"potential pain and gibbitude as a nation\n"
+	"of rogue soldiers run amok among the city.\n"
+	"\n"
+	"Next stop, Hell on Earth!";
+C1TEXT =
+	"YOU HAVE ENTERED DEEPLY INTO THE OCCUPIED\n"
+	"STARPORT. BUT SOMETHING IS WRONG. THE\n"
+	"FEDERATION HAS BROUGHT RUIN\n"
+	"WITH THEM, AND THE SCORCHED REMAINS OF THE\n"
+	"STATION'S TECHNOLOGY BUZZ AS THEY SHUT DOWN.\n"
+	"\n"
+	"AHEAD, YOU SEE A MILITARY OUTPOST, A\n"
+	"FORTIFIED ZONE. IF YOU CAN GET PAST IT,\n"
+	"YOU CAN PENETRATE INTO THE ANNEXED HEART\n"
+	"OF THE STARBASE AND FIND THE CONTROLLING\n"
+	"SWITCH WHICH HOLDS THE CITY'S POPULATION\n"
+	"HOSTAGE.";
+C2TEXT =
+	"YOU HAVE WON! YOUR VICTORY HAS ENABLED\n"
+	"THE CITIZENS TO EVACUATE THE CITY AND ESCAPE\n"
+	"THE NIGHTMARE.  NOW YOU ARE ALONE, ON YOUR\n"
+	"OWN IN THE OCCUPIED ZONE.\n"
+	"SPECIAL OPS SOLDIERS, WAR MACHINES,\n"
+	"AND HORRENDOUS EXPERIMENTS ARE YOUR ONLY\n"
+	"NEIGHBORS.\n"
+	"YOU SIT BACK AND WAIT FOR DEATH, CONTENT\n"
+	"THAT YOU HAVE SAVED SO MANY INNOCENT LIVES.\n"
+	"\n"
+	"BUT THEN, YOUR COLLEAGUES SEND A MESSAGE\n"
+	"TO YOUR PDA READER: \"SENSORS HAVE LOCATED\n"
+	"THE SOURCE OF THE INVASION. IF YOU GO\n"
+	"THERE, YOU MAY BE ABLE TO BLOCK THEIR\n"
+	"ENTRY.  THEIR BASE IS IN THE HEART OF\n"
+	"THE CITY, NOT FAR FROM THE\n"
+	"STARPORT.\" SLOWLY AND PAINFULLY YOU GET\n"
+	"UP AND RETURN TO THE FRAY.";
+C3TEXT =
+	"YOU ARE AT THE RUINED HEART OF THE CITY,\n"
+	"SURROUNDED BY THE CORPSES OF YOUR ENEMIES.\n"
+	"YOU SEE NO WAY TO DESTROY THE SLIPGATE'\n"
+	"ENTRYWAY ON THIS SIDE, SO YOU CLENCH YOUR\n"
+	"TEETH AND PLUNGE THROUGH IT.\n"
+	"\n"
+	"THERE MUST BE A WAY TO CLOSE IT ON THE\n"
+	"OTHER SIDE. WHAT DO YOU CARE IF YOU'VE\n"
+	"GOT TO GO THROUGH HELL TO GET TO IT?";
+C4TEXT =
+	"THE HORRENDOUS VISAGE OF THE BIGGEST\n"
+	"EXPERIMENT YOU'VE EVER SEEN CRUMBLES BEFORE\n"
+	"YOU, AFTER YOU PUMP YOUR ROCKETS INTO\n"
+	"HIS EXPOSED BRAIN. THE MONSTER SHRIVELS\n"
+	"UP AND DIES, ITS THRASHING LIMBS\n"
+	"DEVASTATING UNTOLD MILES OF HELL'S\n"
+	"SURFACE.\n"
+	"\n"
+	"YOU'VE DONE IT. THE INVASION IS OVER.\n"
+	"THE CITY IS SAVED. HELL IS A WRECK. YOU\n"
+	"WONDER WHERE THE FEDERATION IS GONNA RUN\n"
+	"TO NOW. WIPING THE SWEAT FROM YOUR\n"
+	"FOREHEAD YOU BEGIN THE LONG TREK BACK\n"
+	"HOME. REBUILDING YOUR COMPOUND OUGHT\n"
+	"TO BE A LOT MORE FUN THAN RUINING IT WAS.\n";
+C5TEXT =
+	"CONGRATULATIONS, YOU'VE FOUND THE SECRET\n"
+	"LEVEL! LOOKS LIKE IT'S FAR OLDER THAN THE\n"
+	"PLACE YOU JUST WERE. YOU WONDER\n"
+	"WHO THE INHABITANTS OF THIS HIDEAWAY\n"
+	"WILL BE.";
+C6TEXT =
+	"CONGRATULATIONS, YOU'VE FOUND THE\n"
+	"SUPER SECRET LEVEL!  YOU'D BETTER\n"
+	"BLAZE THROUGH THIS ONE!\n";
+P1TEXT =
+	"You gloat over the steaming carcass of the\n"
+	"Hades.  With his death, you've wrested\n"
+	"the Accelerator from the stinking claws\n"
+	"of the Federation. You relax and glance around the\n"
+	"room.  Damn!  There was supposed to be at\n"
+	"least one working prototype, but you can't\n"
+	"see it. The military must have taken it...\n"
+	"\n"
+	"You must find the prototype, or all your\n"
+	"struggles will have been wasted. Keep\n"
+	"moving, keep fighting, keep killing.\n"
+	"Oh yes, keep living, too.";
+P2TEXT =
+	"Even the deadly ghost-filled labyrinth could\n"
+	"not stop you, and you've gotten to the\n"
+	"prototype Accelerator which is soon\n"
+	"efficiently and permanently deactivated.\n"
+	"\n"
+	"You're good at that kind of thing.";
+P3TEXT =
+	"You've bashed and battered your way into\n"
+	"the heart of the devil-hive.  Time for a\n"
+	"Search-and-Destroy mission, aimed at the\n"
+	"otherworldly overseer, who's priming the\n"
+	"Federation's armies for another invasion.\n"
+	"Yeah, he's bad. But you know who's worse!\n"
+	"\n"
+	"Grinning evilly, you check your gear, and\n"
+	"get ready to give the bastard a little Hell\n"
+	"of your own making!";
+P4TEXT =
+	"The Gatekeeper's evil face is splattered\n"
+	"all over the place.  As its tattered corpse\n"
+	"collapses, an inverted Gate forms and\n"
+	"sucks down the shards of the last\n"
+	"prototype Accelerator, not to mention the\n"
+	"few remaining soldiers.  You're done. The F.A.F.\n"
+	"have gotten their filthy claws out of civillian matters.\n"
+	"Remember to tell your grandkids to put a rocket\n"
+	"launcher in your coffin. If you go to Hell\n"
+	"when you die, you'll need it for some\n"
+	"final cleaning-up ...";
+
+T1TEXT =
+	"You've fought your way out of the military\n"
+	"experimental labs. It seems that the Federation has\n"
+	"been dabbling in hunting you down again,\n"
+	"but as always, you're ahead of the game. With their\n"
+	"high turnover, it must be hard for the poor\n"
+	"old F.A.F. to buy corporate health insurance\n"
+	"nowadays...\n"
+	"\n"
+	"Ahead lies the military complex, packed\n"
+	"to the brim with bloodthirsty soldiers, hot to put\n"
+	"you six-feet under. With luck, the\n"
+	"complex still has some warlike ordnance\n"
+	"laying around.";
+T2TEXT =
+	"You hear the grinding of heavy machinery\n"
+	"ahead.  You sure hope they're not stamping\n"
+	"out more of those freaks, but you're ready to\n"
+	"ream out a whole herd if you have to.\n"
+	"They might be planning a full-fledged assault, but\n"
+	"you feel about as mean as two thousand\n"
+	"maniacs packed into one mad killer.\n"
+	"\n"
+	"You don't plan to go down easy.";
+T4TEXT =
+	"Suddenly, all is silent, from one horizon\n"
+	"to the other. The agonizing echo of Hell\n"
+	"fades away, the nightmare sky turns to\n"
+	"blue, the heaps of agent corpses start \n"
+	"to evaporate along with the evil stench \n"
+	"that filled the air. Jeeze, maybe you've\n"
+	"done it. Have you really won?\n"
+	"\n"
+	"After how many times you've killed this\n"
+	"thing, you better have won.\n"
+	"\n"
+	"Something rumbles in the distance.\n"
+	"A blue light begins to glow inside the\n"
+	"ruined skull of the otherworldly overseer.";
+T6TEXT =
+	"Time for a vacation. You've burst the\n"
+	"bowels of the F.A.F. and by golly you're ready\n"
+	"for a break\n"
+	"'Maybe someone else can kick their asses\n"
+	"next time around...' you mutter to yourself.\n"
+	"Ahead lies a quiet town,\n"
+	"with peaceful flowing water, quaint\n"
+	"buildings, and presumably no government spooks.\n"
+	"\n"
+	"As you step off the transport, you hear\n"
+	"the stomp of the robotic Hades suit.";
+
+NERVETEXT =
+	"TROUBLE WAS BREWING AGAIN IN YOUR FAVORITE\n"
+	"VACATION SPOT... HELL. SOME ROGUE GENERAL\n"
+	"PUNK THOUGHT HE COULD TURN HELL INTO A\n"
+	"PERSONAL AMUSEMENT PARK, AND MAKE EARTH\n"
+	"THE TICKET BOOTH.\n"
+	"\n"
+	"WELL THAT MECHANICAL FREAK SHOW DIDN'T\n"
+	"KNOW WHO WAS COMING TO THE FAIR. THERE'S\n"
+	"NOTHING LIKE A SHOOTING GALLERY FULL OF\n"
+	"THOSE COLD-BLOODED SOLDIERS TO GET THE\n"
+	"BLOOD PUMPING...\n"
+	"\n"
+	"NOW THE WALLS OF THE HADES' LABYRINTH\n"
+	"ECHO WITH THE SOUND OF HIS METALLIC LIMBS\n"
+	"HITTING THE FLOOR. HIS PILOT'S DEATH MOAN GURGLES\n"
+	"OUT THROUGH THE MESS YOU LEFT OF HIS SUIT.\n"
+	"\n"
+	"THIS RIDE IS CLOSED.\n";

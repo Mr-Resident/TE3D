@@ -1,0 +1,47 @@
+version "4.14.0"
+
+#include "zscript/Nash/NashGoreMath.zc"
+#include "zscript/Nash/NashGorePlugin.zc"
+#include "zscript/Nash/NashGoreGameplayStatics.zc"
+#include "zscript/Nash/NashGoreFloaterDetector.zc"
+#include "zscript/Nash/NashGoreHandler.zc"
+#include "zscript/Nash/NashGoreBlood.zc"
+#include "zscript/Nash/NashGoreBloodPlane.zc"
+#include "zscript/Nash/NashGoreGibs.zc"
+#include "zscript/Nash/NashGoreRealGibs.zc"
+#include "zscript/Nash/NashGoreCrushedGibs.zc"
+#include "zscript/Nash/NashGoreSquishyGibs.zc"
+#include "zscript/Nash/NashGoreIceChunk.zc"
+#include "zscript/Nash/NashGoreLiquidBlood.zc"
+#include "zscript/Nash/NashGoreActor.zc"
+#include "zscript/Nash/NashGoreCorpseHitbox.zc"
+#include "zscript/Nash/NashGoreTestMonster.zc"
+#include "zscript/Nash/NashGoreOptionMenu.zc"
+
+#include "ZScript/Effects/Flame.zsc"
+#include "ZScript/Effects/Liquids.zsc"
+
+#include "zscript/weapons/BaseWeapon.zsc"
+#include "zscript/items/equipment/pig.zsc"
+
+#include "zscript/weapons/extra/fish.zsc"
+#include "zscript/weapons/extra/pumpkinstaff.zsc"
+#include "zscript/weapons/extra/skullgun.zsc"
+#include "zscript/weapons/extra/halloweenlauncher.zsc"
+
+#include "ZScript/NPCs/base.zsc"
+
+#include "zscript/NPCs/extras/spookyskeleton.zsc"
+#include "zscript/NPCs/extras/spookyspectre.zsc"
+#include "ZScript/NPCs/extras/Wizard.zsc"
+
+#include "ZScript/items/powerups/hazsuit.zsc"
+
+// global constants
+const STAT_NashGore_Gore = Thinker.STAT_USER + 1;
+const SLAUGHTERMAP_DIST = 1000.0;
+const MAP_EPSILON = 1 / 65536.;
+
+#include "zscript/Nash/NashMove.zc"
+
+#include "zscript/stats.zs"

@@ -1,0 +1,50 @@
+Model JohnCarmack
+{
+	ROTATING
+	Path "MODELS"
+	Model 0 "carmack.md2"
+	Skin 0 "carmack.png"
+	FrameIndex CARM A 0 0
+	Offset 0 30 0
+}
+
+Model ProjBullet
+{ 
+   Path "Models"
+   SKIN 0 "tracer.png"
+   MODEL 0 "Tracer.md3" 
+   Scale 0.75 2.0 2.0
+   PITCHFROMMOMENTUM
+   Offset 0 0 0
+   
+   FrameIndex TRCR A 0 0
+}
+
+Model DummyTracer
+{ 
+   Path "Models"
+   SKIN 0 "tracer.png"
+   MODEL 0 "Tracer.md3" 
+   Scale 0.75 1.5 1.5
+   PITCHFROMMOMENTUM
+   Offset 0 0 0
+   
+   FrameIndex TRCR A 0 0
+}
+
+Model MGNail
+{ 
+   Path "Models/Proj"
+   SKIN 0 "NailSkin.png"
+   MODEL 0 "Nail.md2" 
+   Scale 1.0 1.0 1.0
+   PITCHFROMMOMENTUM
+   Offset 0 0 0
+   
+   FrameIndex NLPJ A 0 0
+}
+
+#include "models/nashgore/BloodSpot/_models.lmp"
+#include "models/nashgore/CorpseBlood/_models.lmp"
+#include "models/nashgore/Footprint/_models.lmp"
+#include "models/nashgore/BloodTrail/_models.lmp"

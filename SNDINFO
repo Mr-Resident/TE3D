@@ -1,0 +1,1376 @@
+weapons/wolfmg WOLFMG
+
+items/healthsoul SOULUP
+
+hazmat/tazer	DSTAZER
+
+$random misc/metalstep	{METSTEP1 METSTEP2 METSTEP3 METSTEP4}
+
+METSTEP1 METSTEP1
+METSTEP2 METSTEP2
+METSTEP3 METSTEP3
+METSTEP4 METSTEP4
+
+$random misc/lightstep {LTSTEP1 LTSTEP2 LTSTEP3}
+
+LTSTEP1 LTSTEP1
+LTSTEP2 LTSTEP2
+LTSTEP3 LTSTEP3
+
+$random misc/mediumstep {MEDSTEP1 MEDSTEP2 MEDSTEP3 MEDSTEP4}
+
+MEDSTEP1 MEDSTEP1
+MEDSTEP2 MEDSTEP2
+MEDSTEP3 MEDSTEP3
+MEDSTEP4 MEDSTEP4
+
+$random misc/heavystep {HEAVYST1 HEAVYST2 HEAVYST3 HEAVYST4 HEAVYST5 HEAVYST6 HEAVYST7}
+
+HEAVYST1 HEAVYST1
+HEAVYST2 HEAVYST2
+HEAVYST3 HEAVYST3
+HEAVYST4 HEAVYST4
+HEAVYST5 HEAVYST5
+HEAVYST6 HEAVYST6
+HEAVYST7 HEAVYST7
+
+plasmatrooper/death PLASDTH1
+
+$random plasmatrooper/pain {PLSPAIN1 PLSPAIN2}
+
+PLSPAIN1 PLSPAIN1
+PLSPAIN2 PLSPAIN2
+
+plasmatrooper/active PLASACT
+
+$random weapons/rattlersteam {RSTEAM1 RSTEAM2}
+
+RSTEAM1 RSTEAM1
+RSTEAM2 RSTEAM2
+
+$random agent/sight {AGNTSIT1 AGNTSIT2 AGNTSIT3}
+
+AGNTSIT1 AGNTSIT1
+AGNTSIT2 AGNTSIT2
+AGNTSIT3 AGNTSIT3
+
+$random agent/death {AGNTDTH1 AGNTDTH2 AGNTDTH3}
+
+AGNTDTH1 AGNTDTH1
+AGNTDTH2 AGNTDTH2
+AGNTDTH3 AGNTDTH3
+
+agent/active AGNTACT
+
+agent/pain AGNTPAIN
+
+$random lasergunner/active {LASRACT1 LASRACT2 LASRACT3 LASRACT4 LASRACT5}
+
+LASRACT1 LASRACT1
+LASRACT2 LASRACT2
+LASRACT3 LASRACT3
+LASRACT4 LASRACT4
+LASRACT5 LASRACT5
+
+misc/melting PLASMELT
+
+misc/disintegrating LASRDIST
+
+$volume misc/disintegrating 0.2
+
+$volume misc/melting 0.5
+
+$random nailguy/pain {NGPAIN1 NGPAIN2 NGPAIN3}
+
+NGPAIN1 NGPAIN1
+NGPAIN2 NGPAIN2
+NGPAIN3 NGPAIN3
+
+$random nailguy/death {NGDEATH1 NGDEATH2 NGDEATH3}
+
+NGDEATH1 NGDEATH1
+NGDEATH2 NGDEATH2
+NGDEATH3 NGDEATH3
+
+$random nailguy/active {NGACTIV1 NGACTIV2 NGACTIV3 NGACTIV4 NGACTIV5}
+
+NGACTIV1 NGACTIV1
+NGACTIV2 NGACTIV2
+NGACTIV3 NGACTIV3
+NGACTIV4 NGACTIV4
+NGACTIV5 NGACTIV5
+
+$random nailguy/sight {NGSIGHT1 NGSIGHT2}
+
+NGSIGHT1 NGSIGHT1
+NGSIGHT2 NGSIGHT2
+
+nailguy/auto NGAUTO
+
+nailguy/loading NGLOAD
+
+weapons/nailgun2 NAILFIR2
+
+$random misc/metalstep	{METSTEP1 METSTEP2 METSTEP3 METSTEP4}
+
+METSTEP1 METSTEP1
+METSTEP2 METSTEP2
+METSTEP3 METSTEP3
+METSTEP4 METSTEP4
+
+items/jetpack JET
+
+items/jetpackon JETON
+
+items/jetpackoff JETOFF
+
+$random items/jetpackout {JETOUT1 JETOUT2 JETOUT3}
+
+JETOUT1 JETOUT1
+JETOUT2 JETOUT2
+JETOUT3 JETOUT3
+
+weapons/winding WINDING
+
+weapons/winddown WINDDOWN
+
+items/waterup WATERUP
+
+$alias imp/melee misc/claw
+
+$random weapons/pistolfire {PISTOL1 PISTOL2 PISTOL3}
+
+PISTOL1 PISTOL1
+PISTOL2 PISTOL2
+PISTOL3 PISTOL3
+
+$random weapons/laserscorch {LASRDTH1 LASRDTH2 LASRDTH3 LASRDTH4}
+
+LASRDTH1 LASRDTH1
+LASRDTH2 LASRDTH2
+LASRDTH3 LASRDTH3
+LASRDTH4 LASRDTH4
+
+$volume weapons/laserscorch 0.2
+
+$random misc/claw {CLAW1 CLAW2 CLAW3 CLAW4 CLAW5 CLAW6 CLAW7 CLAW8 CLAW9 CLAW10}
+
+CLAW1 CLAW1
+CLAW2 CLAW2
+CLAW3 CLAW3
+CLAW4 CLAW4
+CLAW5 CLAW5
+CLAW6 CLAW6
+CLAW7 CLAW7
+CLAW8 CLAW8
+CLAW9 CLAW9
+CLAW10 CLAW10
+
+
+
+
+weapons/nailgunclick NGCLICK
+
+$volume weapons/nailgunclick 0.5
+
+weapons/nailtink NAILTINK
+
+$volume weapons/nailtink 0.7
+
+weapons/fistsup FSTICUFF
+
+weapons/grenadebeep GRENBEEP
+
+weapons/burstslide BRSTSLDE
+
+$volume weapons/winding 1.0
+
+$volume weapons/winddown 1.0
+
+weapons/machinegun RIFLE2
+
+$random weapons/supernailgun {SNGFIRE1 SNGFIRE2 SNGFIRE3}
+
+SNGFIRE1 SNGFIRE1
+SNGFIRE2 SNGFIRE2
+SNGFIRE3 SNGFIRE3
+
+$random weapons/snglayer {SNGLAYER1 SNGLAYER2 SNGLAYER3 SNGLAYER4 SNGLAYER5}
+
+SNGLAYER1 SNGLAYER1
+SNGLAYER2 SNGLAYER2
+SNGLAYER3 SNGLAYER3
+SNGLAYER4 SNGLAYER4
+SNGLAYER5 SNGLAYER5
+
+pickups/quad QUAD
+
+misc/fuelline FUELLINE
+
+$volume misc/fuelline 0.4
+
+$alias vile/raise misc/resurrect
+
+$volume misc/resurrect 0.5
+
+$random misc/resurrect {RESURCT1 RESURCT2}
+
+RESURCT1 RESURCT1
+RESURCT2 RESURCT2
+
+$random weapons/drop {WDROP1 WDROP2 WDROP3 WDROP4}
+
+WDROP1 WDROP1
+WDROP2 WDROP2
+WDROP3 WDROP3
+WDROP4 WDROP4
+
+$volume weapons/burstpistol 0.7
+
+weapons/burstpistol BRSTPSTL
+
+kronos/sight KRNSIGHT
+
+$random kronos/active {KRNACT1 KRNACT2 KRNACT3 KRNACT4}
+
+KRNACT1 KRNACT1
+KRNACT2 KRNACT2
+KRNACT3 KRNACT3
+KRNACT4 KRNACT4
+
+$random kronos/pain {KRNPAIN1 KRNPAIN2 KRNPAIN3}
+
+KRNPAIN1 KRNPAIN1
+KRNPAIN2 KRNPAIN2
+KRNPAIN3 KRNPAIN3
+
+$random kronos/death {KRNDETH1 KRNDETH2}
+
+KRNDETH1 KRNDETH1
+KRNDETH2 KRNDETH2
+
+$random electrogun/shoot { PZAPSEE1 PZAPSEE2 }
+
+PZAPSEE1 PZAPSEE1
+PZAPSEE2 PZAPSEE2
+	
+electrogun/hit			PZAPHIT
+
+weapons/riflelayer RIFLEF2
+
+weapons/tankbulletexplosion TANKEXP1
+
+weapons/magout2 MAGOUT2
+
+weapons/magin2 MAGIN2
+
+$random weapons/minigun {MINFIRE1 MINFIRE2 MINFIRE3}
+
+MINFIRE1 MINFIRE1
+MINFIRE2 MINFIRE2
+MINFIRE3 MINFIRE3
+
+grenade/pinpull PINPULL
+
+hazmat/active HAZACT
+
+$random hazmat/death {HAZDETH1 HAZDETH2 HAZDETH3}
+
+HAZDETH1 HAZDETH1
+HAZDETH2 HAZDETH2
+HAZDETH3 HAZDETH3
+
+$random hazmat/sight {HAZSGHT1 HAZSGHT2 HAZSGHT3}
+
+HAZSGHT1 HAZSGHT1
+HAZSGHT2 HAZSGHT2
+HAZSGHT3 HAZSGHT3
+
+$volume hazmat/sight 0.6
+
+items/ammosatchel BACKPACK
+
+$random riot/sight {RTSIGHT1 RTSIGHT2 RTSIGHT3 RTSIGHT4}
+
+RTSIGHT1 RTSIGHT1
+RTSIGHT2 RTSIGHT2
+RTSIGHT3 RTSIGHT3
+RTSIGHT4 RTSIGHT4
+
+$random riot/crouched {RTCRCH1 RTCRCH2}
+
+RTCRCH1 RTCRCH1
+RTCRCH2 RTCRCH2
+
+$random riot/death {RTDEATH1 RTDEATH2 RTDEATH3}
+
+RTDEATH1 RTDEATH1
+RTDEATH2 RTDEATH2
+RTDEATH3 RTDEATH3
+
+$random riot/pain {RITPAIN1 RITPAIN2 RITPAIN3}
+
+RITPAIN1 RITPAIN1
+RITPAIN2 RITPAIN2
+RITPAIN3 RITPAIN3
+
+$volume weapons/riflelayer 0.5
+
+items/map MAPUP
+
+weapons/shell4 SHELL4
+
+misc/announcement1 ANN11
+
+Flamethrower/Fire	DSFLAMFI
+Flamethrower/Loop	DSFLAMLO
+
+hades/railgun HADESRLG
+
+$volume barrel/push 0.5
+
+$random barrel/pain {BARRHIT1 BARRHIT2 BARRHIT3 BARRHIT4}
+
+BARRHIT1 BARRHIT1
+BARRHIT2 BARRHIT2
+BARRHIT3 BARRHIT3
+BARRHIT4 BARRHIT4
+
+barrel/push BARRPUSH
+
+"weather/rain" RAIN
+"weather/wind" WIND
+
+PDA/Interface/Menu_Open "sounds/PDA/pda_open.ogg"
+PDA/Interface/Menu_Close "sounds/PDA/pda_close.ogg"
+PDA/Interface/Hover "sounds/PDA/pda_hover.ogg"
+PDA/Interface/Activate "sounds/PDA/pda_activate.ogg"
+
+weapons/railup RAILGUP
+
+$random "weather/thunder" { THND1 THND2 THND3 THND4 THND5 THND6 }
+THND1 THND1
+THND2 THND2
+THND3 THND3
+THND4 THND4
+THND5 THND5
+THND6 THND6
+
+$random satellite/pain {SATPAIN1 SATPAIN2}
+
+SATPAIN1 SATPAIN1
+SATPAIN2 SATPAIN2
+
+$random satellite/sight {SATTSIT1 SATTSIT2}
+
+SATTSIT1 SATTSIT1
+SATTSIT2 SATTSIT2
+
+$random satellite/active {SATTACT1 SATTACT2 SATTACT3 SATTACT4 SATTACT5 SATTACT6}
+
+SATTACT1 SATTACT1
+SATTACT2 SATTACT2
+SATTACT3 SATTACT3
+SATTACT4 SATTACT4
+SATTACT5 SATTACT5
+SATTACT6 SATTACT6
+
+$random satellite/beam {SATBEAM1 SATBEAM2 SATBEAM3 SATBEAM4}
+
+SATBEAM1 SATBEAM1
+SATBEAM2 SATBEAM2
+SATBEAM3 SATBEAM3
+SATBEAM4 SATBEAM4
+
+$random satellite/death {SATTDTH1 SATTDTH2 SATTDTH3}
+
+SATTDTH1 SATTDTH1
+SATTDTH2 SATTDTH2
+SATTDTH3 SATTDTH3
+
+satellite/charge SATTCHRG
+
+$volume weapons/rattleridle 0.3
+
+weapons/stingerlaunch STLAUNCH
+
+Weapons/NailMGFire	NAILFIRE
+Weapons/NailHit		NAILHIT
+Weapons/NailHitBleed	NAILHTBD
+Weapons/NailFlight	NAILFLY
+
+weapons/shotgunraise SGRAISE
+
+weapons/rifleup2 RIFLUP2
+
+ENFACT1 ENFACT1
+ENFACT2 ENFACT2
+
+misc/jumpboost	JUMPBST
+
+$playeralias player male  *pain100 player/newpain
+
+$playersounddup   player    male    *pain75     *pain100
+$playersounddup   player    male    *pain50     *pain100
+$playersounddup   player    male    *pain25     *pain100
+
+$playeralias	player	male	*falling	player_falling
+
+$playersound	player	male	*surface	SURFACIN
+
+$playersound	player	male	*jump	JUMPBST
+
+$playeralias	player	male	*pain100-fire	player/burnscream
+
+$playersounddup   player    male    *pain100-slime     *pain100-fire
+$playersounddup   player    male    *pain75-slime     *pain100-fire
+$playersounddup   player    male    *pain50-slime     *pain100-fire
+$playersounddup   player    male    *pain25-slime     *pain100-fire
+
+$playersounddup   player    male    *pain75-fire     *pain100-fire
+$playersounddup   player    male    *pain50-fire     *pain100-fire
+$playersounddup   player    male    *pain25-fire     *pain100-fire
+
+$random hades/death {HADDETH1 HADDETH2 HADDETH3}
+
+HADDETH1 HADDETH1
+HADDETH2 HADDETH2
+HADDETH3 HADDETH3
+
+$random hades/pain {HADPAIN1 HADPAIN2 HADPAIN3 HADPAIN4}
+
+HADPAIN1 HADPAIN1
+HADPAIN2 HADPAIN2
+HADPAIN3 HADPAIN3
+HADPAIN4 HADPAIN4
+
+hades/scream HDSCREAM
+
+hades/hit HADHIT
+
+hades/active HADIDLE
+
+hades/sight HADSIGHT
+
+$random player/newpain {PLYPAIN1 PLYPAIN2 PLYPAIN3}
+
+PLYPAIN1 PLYPAIN1
+PLYPAIN2 PLYPAIN2
+PLYPAIN3 PLYPAIN3
+
+$random player_falling {FALLING FALLING2}
+
+FALLING FALLING
+FALLING2 FALLING2
+
+ENFDETH1 ENFDETH1
+ENFDETH2 ENFDETH2
+
+ENFSIT1 ENFSIT1
+ENFSIT2 ENFSIT2
+
+ENFPAIN1 ENFPAIN1
+ENFPAIN2 ENFPAIN2
+ENFPAIN3 ENFPAIN3
+
+$random enforcer/sight {ENFSIT1 ENFSIT2}
+
+$random enforcer/death {ENFDETH1 ENFDETH2}
+
+$random enforcer/active {ENFACT1 ENFACT2}
+
+$random enforcer/pain {ENFPAIN1 ENFPAIN2 ENFPAIN3}
+
+enforcer/gun ENFGUN
+
+$Limit Weapons/NailHit		0
+$Limit Weapons/NailHitBleed	0
+
+Misc/Smash   SMASH
+Weapons/Swing    SWING
+
+$random infected/sight {INFCSIT1 INFCSIT2}
+
+INFCSIT1 INFCSIT1
+INFCSIT2 INFCSIT2
+
+infected/pain INFCPAIN
+
+$random infected/death {INFCDTH1 INFCDTH2 INFCDTH3}
+
+INFCDTH1 INFCDTH1
+INFCDTH2 INFCDTH2
+INFCDTH3 INFCDTH3
+
+$random infected/active {INFCACT1 INFCACT2 INFCACT3 INFCACT4}
+
+INFCACT1 INFCACT1
+INFCACT2 INFCACT2
+INFCACT3 INFCACT3
+INFCACT4 INFCACT4
+
+$random infected/attack {INFCATK1 INFCATK2 INFCATK3}
+
+INFCATK1 INFCATK1
+INFCATK2 INFCATK2
+INFCATK3 INFCATK3
+
+$random misc/pistolcase {PSTCASE1 PSTCASE2 PSTCASE3 PSTCASE4 PSTCASE5 PSTCASE6}
+
+PSTCASE1 PSTCASE1
+PSTCASE2 PSTCASE2
+PSTCASE3 PSTCASE3
+PSTCASE4 PSTCASE4
+PSTCASE5 PSTCASE5
+PSTCASE6 PSTCASE6
+
+$random misc/riflecase {RIFCASE1 RIFCASE2 RIFCASE3 RIFCASE4 RIFCASE5 RIFCASE6}
+
+RIFCASE1 RIFCASE1
+RIFCASE2 RIFCASE2
+RIFCASE3 RIFCASE3
+RIFCASE4 RIFCASE4
+RIFCASE5 RIFCASE5
+RIFCASE6 RIFCASE6
+
+$random misc/shotguncase {SHGCASE1 SHGCASE2 SHGCASE3 SHGCASE4 SHGCASE5 SHGCASE6}
+
+SHGCASE1 SHGCASE1
+SHGCASE2 SHGCASE2
+SHGCASE3 SHGCASE3
+SHGCASE4 SHGCASE4
+SHGCASE5 SHGCASE5
+SHGCASE6 SHGCASE6
+
+$random misc/grenadecase {GRNCASE1 GRNCASE2 GRNCASE3 GRNCASE4 GRNCASE5}
+
+GRNCASE1 GRNCASE1
+GRNCASE2 GRNCASE2
+GRNCASE3 GRNCASE3
+GRNCASE4 GRNCASE4
+GRNCASE5 GRNCASE5
+
+$volume misc/pistolcase 0.2
+$volume misc/shotguncase 0.25
+$volume misc/riflecase 0.2
+$volume misc/grenadecase 0.25
+
+misc/evilkey KEY3
+
+items/gem GEMUP
+
+flesh/attack FLSHBALL
+
+$random misc/gibbed {XDEATH1 XDEATH2 XDEATH3 XDEATH4 XDEATH5 XDEATH6 XDEATH7}
+
+XDEATH1 XDEATH1
+XDEATH2 XDEATH2
+XDEATH3 XDEATH3
+XDEATH4 XDEATH4
+XDEATH5 XDEATH5
+XDEATH6 XDEATH6
+XDEATH7 XDEATH7
+
+cthulhu/see CTHSEE
+
+CTHSEE CTHSEE
+
+$random cthulhu/pain {CTHPAIN1 CTHPAIN2 CTHPAIN3}
+
+CTHPAIN1 CTHPAIN1
+CTHPAIN2 CTHPAIN2
+CTHPAIN3 CTHPAIN3
+
+$random cthulhu/death {CTHDETH1 CTHDETH2}
+
+CTHDETH1 CTHDETH1
+CTHDETH2 CTHDETH2
+
+$random cthulhu/active {CTHACT1 CTHACT2}
+
+CTHACT1 CTHACT1
+CTHACT2 CTHACT2
+
+$random weapons/plasmahit {PDEATH1 PDEATH2 PDEATH3}
+
+PDEATH1 PDEATH1
+PDEATH2 PDEATH2
+PDEATH3 PDEATH3
+
+$random flesh/active {FLSHACT1 FLSHACT2 FLSHACT3 FLSHACT4}
+
+FLSHACT1 FLSHACT1
+FLSHACT2 FLSHACT2
+FLSHACT3 FLSHACT3
+FLSHACT4 FLSHACT4
+
+$random soldier/run {SOLDRUN1 SOLDRUN2 SOLDRUN3}
+
+$random soldier/death {SOLDDTH1 SOLDDTH2}
+
+$random soldier/pain {SLDPAIN1 SLDPAIN2 SLDPAIN3 SLDPAIN4}
+
+SLDIDLE1 SLDIDLE1
+SLDIDLE2 SLDIDLE2
+SLDIDLE3 SLDIDLE3
+
+items/crystals VOLUP
+
+SLDPAIN1 SLDPAIN1
+SLDPAIN2 SLDPAIN2
+SLDPAIN3 SLDPAIN3
+SLDPAIN4 SLDPAIN4
+
+SOLDRUN1 SOLDRUN1
+SOLDRUN2 SOLDRUN2
+SOLDRUN3 SOLDRUN3
+
+SOLDDTH1 SOLDDTH1
+SOLDDTH2 SOLDDTH2
+
+$random Misc/BloodSounds   {BLUD1 BLUD2 BLUD3}
+
+BLUD1 BLUD1
+BLUD2 BLUD2
+BLUD3 BLUD3
+
+Weapons/Overheat	SAWHEAT
+
+weapons/flamecannon CANNFIRE
+
+weapons/flameidle CANNIDLE
+
+$volume weapons/flameidle 0.25
+
+$random hybrid/step	{HYBSTEP1 HYBSTEP2 HYBSTEP3}
+
+HYBSTEP1 HYBSTEP1
+HYBSTEP2 HYBSTEP2
+HYBSTEP3 HYBSTEP3
+
+$random experiment/active   {EXPACT1 EXPACT2 EXPACT3 EXPACT4}
+
+EXPACT1 EXPACT1
+EXPACT2 EXPACT2
+EXPACT3 EXPACT3
+EXPACT4 EXPACT4
+
+$random experiment/death   {EXPDIE1 EXPDIE2 EXPDIE3}
+
+EXPDIE1 EXPDIE1
+EXPDIE2 EXPDIE2
+EXPDIE3 EXPDIE3
+
+hybrid/explosion HYBREXPL
+
+$random player/burnscream {PBURN1 PBURN2}
+PBURN1 PBURN1
+PBURN2 PBURN2
+
+experiment/sight EXPSIGHT
+
+experiment/rocketfly RCKTWHIZ
+
+$volume experiment/rocketfly 0.25
+
+$random Misc/GoreSounds   {GRGORE1 GRGORE2 GRGORE3 GRGORE4 GRGORE5}
+
+GRGORE1 GRGORE1
+GRGORE2 GRGORE2
+GRGORE3 GRGORE3
+GRGORE4 GRGORE4
+GRGORE5 GRGORE5
+
+$volume Misc/GoreSounds 0.25
+
+Weapons/Click CLICK
+
+Weapons/SawStart SAWSTRT
+Weapons/SawStop SAWSTOP
+
+weapons/sshoto			dsdbopn
+weapons/sshotc			dsdbcls
+
+weapons/axedraw DRAW
+
+items/coin COIN
+
+interloper/sight INTRSEE
+interloper/active INTRSEE
+$random interloper/pain {INTRPN1 INTRPN2 INTRPN3 INTRPN4}
+interloper/death INTRDTH
+
+interloper/ball INTRBALL
+
+INTRPN1 INTRPN1
+INTRPN2 INTRPN2
+INTRPN3 INTRPN3
+INTRPN4 INTRPN4
+
+weapons/magin MAGIN
+weapons/magout MAGOUT
+
+$random weapons/automatic {MGFIRE1 MGFIRE2 MGFIRE3}
+
+MGFIRE1 MGFIRE1
+MGFIRE2 MGFIRE2
+MGFIRE3 MGFIRE3
+
+$random dspunch {PUNCH1 PUNCH2 PUNCH3 PUNCH4}
+
+PUNCH1 PUNCH1
+PUNCH2 PUNCH2
+PUNCH3 PUNCH3
+PUNCH4 PUNCH4
+
+doors/polydoor1 DOOR1
+doors/polydoor2 DOOR2
+
+$random weapons/melee {PUNCH1 PUNCH2 PUNCH3 PUNCH4}
+
+PUNCH1 PUNCH1
+PUNCH2 PUNCH2
+PUNCH3 PUNCH3
+PUNCH4 PUNCH4
+
+$random zombie/raise {RAISE1 RAISE2 RAISE3}
+
+RAISE1 RAISE1
+RAISE2 RAISE2
+RAISE3 RAISE3
+
+misc/keytry DOORLOCK
+
+items/rocket STNGUP
+
+weapons/pistolup PISTOLUP
+
+weapons/plasmaup PLASMAUP
+
+weapons/plasmaup2 PLSMAUP2
+
+weapons/laseridle PLASIDLE
+
+weapons/rattleridle RATLIDLE
+
+weapons/rattlerfire RATLFIRE
+
+weapons/rattlertesla RATLTSLA
+
+silent DSEMPTY
+
+misc/null NULL
+
+weapons/rocklx EXPLODE
+weapons/rocketfly RCKTFLY
+
+weapons/throwsawlaunch		dstsawln
+
+weapons/rocketzoomin	RCKTZOOM
+
+weapons/rocketzoomout	RCKTOUT
+
+plasmaspider/die PLASDIE
+
+$random plasmasoldier/sight {SIGHT1 SIGHT2 SIGHT3 SIGHT4}
+SIGHT1 ENFSEE1
+SIGHT2 ENFSEE2
+SIGHT3 ENFSEE3
+SIGHT4 ENFSEE4
+
+$random weapons/pistol2 {PISTOLF1 PISTOLF2 PISTOLF3}
+PISTOLF1 PISTOLF1
+PISTOLF2 PISTOLF2
+PISTOLF3 PISTOLF3
+
+misc/quakeblip QUAKEBLIP
+
+weapons/schick SCHICK
+
+weapons/rifleup RIFLUP
+
+weapons/launcherup LAUNUP
+
+weapons/spaspumpdown SPASDOWN
+weapons/spaspumpup SPASUP
+
+weapons/spasfire DSSHOTGN
+
+SGFIRE1 SGFIRE1
+SGFIRE2 SGFIRE2
+SGFIRE3 SGFIRE3
+SGFIRE4 SGFIRE4
+
+world/quake ""
+
+weapons/magup MAGPIKUP
+
+weapons/vestup ARMRUP2
+weapons/vestup2 ARMRUP3
+
+Shocker/Cooldown DSTAZER
+Shocker/Zap TESLA
+
+AXEHIT1 AXEHIT1
+AXEHIT2 AXEHIT2
+AXEHIT3 AXEHIT3
+AXEHIT4 AXEHIT4
+
+AXEKLNK1 AXEKLNK1
+AXEKLNK2 AXEKLNK2
+AXEKLNK3 AXEKLNK3
+AXEKLNK4 AXEKLNK4
+
+$random axe/randomhit {AXEHIT1 AXEHIT2 AXEHIT3 AXEHIT4}
+
+$random axe/randomklink {AXEKLNK1 AXEKLNK2 AXEKLNK3 AXEKLNK4}
+
+$random autosoldier/sight {AUTOSIGHT1 AUTOSIGHT2 AUTOSIGHT3 AUTOSIGHT4 AUTOSIGHT5}
+AUTOSIGHT1 SOLDSIT
+AUTOSIGHT2 SOLDSIT2
+AUTOSIGHT3 SOLDSIT3
+AUTOSIGHT4 SOLDSIT4
+AUTOSIGHT5 SOLDSIT5
+
+$random autosoldier/firing {SOLDIERFIRE SOLDIERFIRE2 SOLDIERFIRE3 misc/null misc/null misc/null misc/null misc/null misc/null}
+SOLDIERFIRE SOLDFIR1
+SOLDIERFIRE2 SOLDFIR2
+SOLDIERFIRE3 SOLDFIR3
+
+$random autosoldier/grenade { SLDGREN1 SLDGREN2 SLDGREN3 SLDGREN4 }
+
+SLDGREN1 SLDGREN1
+SLDGREN2 SLDGREN2
+SLDGREN3 SLDGREN3
+SLDGREN4 SLDGREN4
+
+Flamethrower/Flame	FMTRFLAM
+
+Weapons/PlasmaBall PLASBALL
+
+weapons/plasmahum HUM
+
+catharsi/sit DSSLSIT
+catharsi/death DSSLDETH
+catharsi/pain DSSLPAIN
+catharsi/shotsit DSSLSHOT
+catharsi/shotdth DSSLSHDT
+catharsi/thermdth DSSLTHMP
+catharsi/thermtick DSSLTHTI
+
+misc/tesla2 BZZZT
+
+weapons/grenadebounce QBOUNCE
+
+FireballSpitter/Launch	DSGRGFIR
+FireballSpitter/Hit		DSGRGHIT
+FireballSpitter/Flight	DSGRGFLY
+$limit FireballSpitter/Flight 0
+$attenuation FireballSpitter/Flight 4
+
+FlameJetter/Fire		DSGRGFLY
+$attenuation FlameJetter/Fire 2
+
+Lamp/On		DSLAMPON
+Lamp/Off	DSLAMPOF
+
+drone1	drone1	
+drone2	drone2	
+drone3	drone3	
+drone4	drone4	
+
+$AMBIENT 32 drone1 SURROUND CONTINUOUS 1.0
+$AMBIENT 33 drone2 SURROUND CONTINUOUS 1.0
+$AMBIENT 34 drone3 SURROUND CONTINUOUS 1.0
+$AMBIENT 35 drone4 POINT CONTINUOUS 1.0
+
+d3drone1 d3drone1
+d3drone2 d3drone2
+d3drone3 d3drone3
+d3drone4 d3drone4
+
+q2amb1 q2amb1
+q2amb2 q2amb2
+q2amb3 q2amb3
+q2amb4 q2amb4
+q2amb5 q2amb5
+
+misc/carnivalmusic CARNIVAL
+
+$AMBIENT 36 d3drone1 POINT CONTINUOUS 1.0
+$AMBIENT 37 d3drone2 POINT CONTINUOUS 1.0
+$AMBIENT 38 d3drone3 POINT CONTINUOUS 1.0
+$AMBIENT 39 d3drone4 POINT CONTINUOUS 1.0
+
+$AMBIENT 40 q2amb1 POINT CONTINUOUS 1.0
+$AMBIENT 41 q2amb2 POINT CONTINUOUS 1.0
+$AMBIENT 42 q2amb3 POINT CONTINUOUS 1.0
+$AMBIENT 43 q2amb4 POINT CONTINUOUS 1.0
+$AMBIENT 44 q2amb5 POINT CONTINUOUS 1.0
+
+$AMBIENT 45 hydrant/broken POINT CONTINUOUS 1.0
+
+$AMBIENT 46 misc/axemusic POINT CONTINUOUS 1.0
+
+$AMBIENT 47 misc/carnivalmusic POINT CONTINUOUS 1.0
+
+$AMBIENT 48 misc/zorromusic POINT CONTINUOUS 1.0
+
+misc/zorromusic ZORRO
+
+misc/axemusic AXEMUSIC
+
+bmamb sounds/bm_ambience.ogg
+
+$ambient 1 bmamb point continuous 1.0 1.0 1.0
+
+Compy1	Compy1	// Computer System At Work
+Compy2	Compy2	// Computer System At Work
+Compy3	Compy3	// Computer System Malfunctioning
+Compy4	Compy4	// Computer System Idling
+
+STRTBAND STRTBAND
+
+$AMBIENT 23 Compy1 POINT  CONTINUOUS 1.0
+$AMBIENT 24 Compy2 POINT  CONTINUOUS 1.0
+$AMBIENT 25 Compy3 POINT  CONTINUOUS 1.0
+$AMBIENT 26 Compy4 POINT  CONTINUOUS 1.0
+$AMBIENT 27 STRTBAND POINT CONTINUOUS 1.0
+$AMBIENT 28 misc/gamemusic POINT CONTINUOUS 1.0
+$AMBIENT 29 misc/radio1 POINT CONTINUOUS 1.0
+$AMBIENT 30 misc/radio2 POINT CONTINUOUS 1.0
+$AMBIENT 31 misc/radio3 POINT CONTINUOUS 1.0
+
+misc/radio1 RDIOAMB1
+misc/radio2 RDIOAMB2
+misc/radio3 RDIOAMB3
+
+world/drip gloop
+
+$random world/watersplash {WATERS1 WATERS2 WATERS3}
+
+WATERS1 WATERS1
+WATERS2 WATERS2
+WATERS3 WATERS3
+
+world/lavasizzle acid5
+world/sludgegloop muck5
+
+SFX/Buzz	DSBUZZ
+
+shark/sight DETECT
+shark/death SQUISH
+shark/active ROAMING
+CHOMP CHOMP
+SWIPE SWIPE
+
+items/armor ARMORUP
+
+items/ammo BOXUP
+
+items/cell CELLUP
+
+items/med MEDUP
+
+items/bomb BOMBUP
+
+items/bomb2 BOMBUP2
+
+items/cell2 CELLUP2
+
+DoomTorch/Ignite	DSFIRSTA
+DemonBuddha/Chant	DSDMNBUD
+$limit DemonBuddha/Chant 0
+$volume DemonBuddha/Chant 0.1
+$attenuation DemonBuddha/Chant 2
+
+zombie/active ZOMBIEACT
+
+qzombie/sight QZSIGHT
+$random qzombie/active {QZACT1 QZACT2}
+$random qzombie/pain {QZPAIN1 QZPAIN2}
+
+QZACT1 QZACT1
+QZACT2 QZACT2
+
+QZPAIN1 QZPAIN1 
+QZPAIN2 QZPAIN2
+
+teslabot/active TESIDLE
+teslabot/sight TESIGHT
+teslabot/death TESDEATH
+teslabot/charge TCHARGE
+
+$random teslabot/shooting {DRSHOOT1 DRSHOOT2 DRSHOOT3}
+
+DRSHOOT1 DRSHOOT1
+DRSHOOT2 DRSHOOT2
+DRSHOOT3 DRSHOOT3
+
+Hanger/Gib	DSQ2GIB
+
+Hanger/Sight	GK_SGHT1
+
+GK_ATCK1	GK_ATCK1
+GK_ATCK2	GK_ATCK2
+GK_ATCK3	GK_ATCK3
+
+$random Hanger/Attack	{ GK_ATCK1 GK_ATCK2 GK_ATCK3 }
+
+Hanger/Active	GK_IDLE
+
+Hanger/Pain	GK_PAIN1
+
+Hanger/Death	GK_DETH1
+
+SlimeBall/Splat	DSSICKEX
+$limit SlimeBall/Splat 0
+
+skeleton/pain DSSKPAIN
+skeleton/collapse DSSKECOL
+
+RatSpawn/Sight RATSPAWN
+
+pistol/magin MAGIN
+pistol/magout MAGOUT
+
+//Hydrant
+hydrant/death	METALBRK	//iD & Gray, from Return to Castle Wolfenstein
+hydrant/broken	WCFLOW		//3dRealms, from Duke Nukem 3d
+
+Ambient/Rain	AMBRAIN
+
+QuadDamage/Pickup QUAD
+
+$random ZombieFodder/Sight { FODDERSEE1 FODDERSEE2 }
+FODDERSEE1	FODDSEE1
+FODDERSEE2	FODDSEE2
+
+$random ZombieFodder/Active { FODDERACT1 FODDERACT2 }
+FODDERACT1	FODDACT1
+FODDERACT2	FODDACT2
+
+ZombieFodder/Pain	FODDPAIN
+
+$random ZombieFodder/Death { FODDERDIE1 FODDERDIE2 }
+FODDERDIE1	FODDDIE1
+FODDERDIE2	FODDDIE2
+
+ZombieFodder/Melee DSCLAW
+ZombieFodder/Soul	FODDSOUL
+
+ZFlesh/Throw	FODDATK
+ZFlesh/Miss		FODDMISS
+ZFlesh/Hit		FODDHIT
+
+Weapons/Suppressed SUPPRESS
+
+wind	wind	// Gentle Cold Wind
+wind2	wind2	// Strong Cold Wind
+wind3	wind3	// Intense Tornado
+wind4	wind4	// Intense Wind
+wind5	wind5	// Intense Sandstorm
+
+Steam/Loop	STEMLOOP
+Steam/Fire	STEMFIRE
+
+items/doll DOLLSONG
+
+monster/wiksit                  dswiksit
+$random monster/wikact		{ monster/wikac1    monster/wikac2 }
+monster/wikac1                  dswikac1
+monster/wikac2                  dswikac2
+monster/wikatk                  dswikatk
+monster/wikpai                  dswikpai
+monster/wikdth                  dswikdth
+weapons/firmfi                  dsfirmfi
+weapons/firex5                  dsfirex5
+monster/tenpn1                  dstenpn1
+monster/tenpn2                  dstenpn2
+
+SFX/FireStart	FIRESTRT
+SFX/FireLoop1	FIRELOP1
+SFX/FireLoop2	FIRELOP2
+SFX/FireLoop3	FIRELOP3
+SFX/FireDie	FIREDIE
+
+$Limit SFX/FireStart	0
+$Limit SFX/FireLoop	0
+$Limit SFX/FireDie	0
+
+FOOD1 FOOD1
+FOOD2 FOOD2
+FOOD3 FOOD3
+$random misc/eating { FOOD1 FOOD2 FOOD3 }
+
+DRINK1 DRINK1
+DRINK2 DRINK2
+DRINK3 DRINK3
+$random misc/drinking { DRINK1 DRINK2 DRINK3 }
+
+weapons/pbbounce		dspipbnc
+weapons/pbthrow		        dspipthr
+weapons/pbarm		        dspiparm
+weapons/explode1	        dspipex1
+weapons/explode2	        dspipex2
+weapons/explode3	        dspipex3
+weapons/explode4	        dspipex4
+$random weapons/explode  { weapons/explode1 weapons/explode2 weapons/explode3 weapons/explode4 }
+
+misc/gamemusic JUNGLE
+
+cysatyr/sight DSCSTSIT
+cysatyr/active DSCSTACT
+cysatyr/pain DSCSTPAI
+cysatyr/death DSCSTDTH
+
+cysatyr/fire dsshotgn
+
+weapons/autoshotgun		AUTOSG
+
+weapons/sliderelease SLIDE
+
+$random misc/burndeath {BURNDETH BRNDETH2 BRNDETH3 BRNDETH4}
+
+BURNDETH BURNDETH
+BRNDETH2 BRNDETH2
+BRNDETH3 BRNDETH3
+BRNDETH4 BRNDETH4
+
+oldone/flamethrower OLDFIRE
+
+oldone/flames OLDFIRE2
+
+misc/laserdeath LASRDETH
+
+ZMTank/see DSZTANK1
+ZMTank/pain DSZTANKP
+ZMTank/death DSZTANKD
+ZMTank/Run DSZTANK2
+
+Strobelight/Alarm	DSKLAXON
+$attenuation Strobelight/Alarm 3
+
+misc/smashed TSTTB
+
+weapons/nailgunraise NAILUP
+
+stone/break		wallbrk
+
+misc/key KEY
+
+misc/techkey KEY2
+
+misc/setfire ABLAZE
+
+$random misc/keyboard {KEYB1 KEYB2 KEYB3 KEYB4}
+
+KEYB1 KEYB1
+KEYB2 KEYB2
+KEYB3 KEYB3
+KEYB4 KEYB4
+
+weapons/ratup RATUP
+
+menu/activate			MenuOpen	// Activate a new menu
+menu/backup			MenuNo	// Backup to previous menu
+menu/prompt			MenuEh	// Activate a prompt "menu"
+menu/cursor			dspstop		// Move cursor up/down
+$random menu/change	{KEYB1 KEYB2 KEYB3 KEYB4}
+menu/invalid			dsoof		// Menu not available
+menu/dismiss			MenuNo	// Dismiss a prompt message
+menu/choose			MenuYes	// Choose a menu item
+menu/clear			MenuClse	// Close top menu
+
+weapons/plasmashot PLAZ1
+
+weapons/plasmadeath PLAZ2
+
+items/flashlight LITEUP
+
+items/pistolmag PMAGUP
+
+items/shellbox SHELLBOX
+
+World/Bubbles	DSBUBBLE
+$attenuation World/Bubbles 4
+$volume World/Bubbles 0.5
+
+misc/brokenswitch BRKNSWCH
+
+weapons/axecut SPLICE
+weapons/axecut2 AXEHIT
+weapons/axebang CLANG
+
+$random Ambient/BushDamaged { BushDamaged1 BushDamaged2 BushDamaged3 }
+BushDamaged1 bushdmg1
+BushDamaged2 bushdmg2
+BushDamaged3 bushdmg3
+
+$random stalker/sight 		{ STLKSIT1  STLKSIT2 STLKSIT2 }
+$random stalker/death 		{ STADTH1  STADTH2 STADTH3 STADTH4 }
+$random stalker/pain 		{ STLKPN1  STLKPN2 STLKPN3 }
+
+$random stalker/active        { STLKACT1 STLKACT2 STLKACT3 STLKACT4 STLKACT5 STLKACT6 STLKACT7 }
+
+STLKACT1 STLKACT1
+STLKACT2 STLKACT2
+STLKACT3 STLKACT3
+STLKACT4 STLKACT4
+STLKACT5 STLKACT5
+STLKACT6 STLKACT6
+STLKACT7 STLKACT7
+
+STLKPN1 STLKPN1
+STLKPN2 STLKPN2
+STLKPN3 STLKPN3
+
+STLKSIT1 STLKSIT1
+STLKSIT2 STLKSIT2
+STLKSIT3 STLKSIT3
+
+STADTH1 STADTH1
+STADTH2 STADTH2
+STADTH3 STADTH3
+STADTH4 STADTH4
+
+monster/vulswg                  dsvulswg
+monster/vulhit                  dsvulhit
+monster/vulsh1                  dsvulsh1
+monster/vulsh2                  dsvulsh2
+
+sawcubus/sight		SWCBSIT
+sawcubus/pain		SWCBPAIN
+sawcubus/death		SWCBDEAD
+sawcubus/active		SWCBACT
+sawcubus/attack		SWCBATAK
+
+brute/idle BRUTEIDL
+brute/death BRUTEDTH
+brute/sight BRUTESEE
+
+$random brute/pain {BRUTEPN1 BRUTEPN2}
+
+BRUTEPN1 BRUTEPN1
+BRUTEPN2 BRUTEPN2
+
+//NASHGORE SOUNDS
+
+//===========================================================================
+//
+// Blood Splash
+//
+//===========================================================================
+
+nashgore/bloodsplash1 "sounds/NashGore/blood splash 01.ogg"
+nashgore/bloodsplash2 "sounds/NashGore/blood splash 02.ogg"
+nashgore/bloodsplash3 "sounds/NashGore/blood splash 03.ogg"
+
+$random nashgore/bloodsplash
+{
+	nashgore/bloodsplash1
+	nashgore/bloodsplash2
+	nashgore/bloodsplash3
+}
+
+$limit nashgore/bloodsplash 2
+$volume nashgore/bloodsplash 0.3
+
+//===========================================================================
+//
+// Blood Drop
+//
+//===========================================================================
+
+nashgore/blooddrop01 "sounds/NashGore/blood drop 01.ogg"
+nashgore/blooddrop02 "sounds/NashGore/blood drop 02.ogg"
+
+$random nashgore/blooddrop
+{
+	nashgore/blooddrop01
+	nashgore/blooddrop02
+}
+
+$volume nashgore/blooddrop 0.25
+$limit nashgore/blooddrop 2
+
+//===========================================================================
+//
+// Small Gib
+//
+//===========================================================================
+
+nashgore/gibsmall01 "sounds/NashGore/gib small 01.ogg"
+nashgore/gibsmall02 "sounds/NashGore/gib small 02.ogg"
+
+$random nashgore/gibsmall
+{
+	nashgore/gibsmall01
+	nashgore/gibsmall02
+}
+
+$volume nashgore/gibsmall 0.44;
+
+$limit misc/gibbed 3
+
+//===========================================================================
+//
+// Bouncing Gib
+//
+//===========================================================================
+
+nashgore/gibbounce01 "sounds/NashGore/gib bounce 01.ogg"
+nashgore/gibbounce02 "sounds/NashGore/gib bounce 02.ogg"
+nashgore/gibbounce03 "sounds/NashGore/gib bounce 03.ogg"
+
+$random nashgore/gibbounce
+{
+	nashgore/gibbounce01
+	nashgore/gibbounce02
+	nashgore/gibbounce03
+}
+
+$volume nashgore/gibbounce 0.225
+$limit nashgore/gibbounce 4
+
+//===========================================================================
+//
+// Body Drop
+//
+//===========================================================================
+
+nashgore/bodydrop "sounds/NashGore/body drop 01.ogg"
+
+//===========================================================================
+//
+// Bullet Hit Flesh
+//
+//===========================================================================
+
+nashgore/bullethitflesh "sounds/NashGore/bullet hit flesh.ogg"
+$volume nashgore/bullethitflesh 0.23
+
+doors/techdooropen TEKDOORO
+doors/techdoorclose TEKDOORC
+
+PHNETON1 PHNETON1
+PHNETON2 PHNETON2
+PHNETON3 PHNETON3
+PHNETON4 PHNETON4
+PHNETON5 PHNETON5
+PHNETON6 PHNETON6
+PHNETON7 PHNETON7
+PHNETON8 PHNETON8
+PHNETON9 PHNETON9
+PHNETN10 PHNETN10
+PHNETN11 PHNETN11
+
+$random misc/phone {PHNETON1 PHNETON2 PHNETON3 PHNETON4 PHNETON5 PHNETON6 PHNETON7 PHNETON8 PHNETON9 PHNETN10 PHNETN11}
+
+$volume misc/phone 0.5
+
+
+$alias				intermission/tick			menu/change
+$alias				intermission/nextstage		PDA/Interface/Menu_Open
+$alias				intermission/paststats		PDA/Interface/Menu_Close
+$alias				intermission/pastcoopstats	PDA/Interface/Menu_Close

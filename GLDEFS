@@ -1,0 +1,529 @@
+
+
+#Include "Decorate/Weapons/GLDefs/Laser"
+#Include "Decorate/Weapons/GLDefs/Railgun"
+#Include "Decorate/Weapons/GLDefs/SchockGewehr"
+#Include "Decorate/Weapons/GLDefs/Misc"
+
+#Include "Decorate/Items/GLDefs/Items"
+
+#Include "Decorate/Items/GLDefs/Powerups"
+
+#Include "Decorate/NPCs/GLDefs/TeslaBot"
+#Include "Decorate/NPCs/GLDefs/Misc"
+#Include "Decorate/NPCs/GLDefs/Satellite"
+#Include "Decorate/NPCs/GLDefs/Enforcer"
+#Include "Decorate/NPCs/GLDefs/Soldier"
+#Include "Decorate/NPCs/GLDefs/DigiGod"
+
+#Include "Decorate/Deco/GLDefs/Light"
+#include "decorate/deco/GLDefs/KDTorches"
+
+PointLight ShockAttack
+{
+Color 0.25 0.25 1.0
+Size 64
+}
+
+Object ShockTrooper
+{
+Frame HMZPF { Light ShockAttack }
+}
+
+ flickerlight OLDP_X1
+{
+    color 0 1 0
+    size 40
+    secondarySize 35
+    chance 0.4
+}
+
+ flickerlight OLDP_X2
+{
+    color 0 1 0
+    size 30
+    secondarySize 25
+    chance 0.4
+}
+
+pointlight OLDP_X3
+{
+    color 0.0 1.0 0.0
+    size 48
+    offset 0 0 0
+} 
+
+pointlight OLDP_X4
+{
+    color 0.0 1.0 0.0
+    size 64
+    offset 0 0 0
+} 
+
+pointlight OLDP_X5
+{
+    color 0.0 1.0 0.0
+    size 128
+    offset 0 0 0
+} 
+
+pointlight OLDP_X6
+{
+    color 0.0 1.0 0.0
+    size 64
+    offset 0 0 0
+} 
+
+pointlight JETFLAME
+{
+    color 0.4 0.2 0.1
+    size 24
+}
+
+flickerlight DTFOG1
+{
+    color 0.4 0.6 1.0
+    size 84
+    secondarySize 96
+    chance 0.4
+	attenuate 1
+}
+
+flickerlight DTFOG2
+{
+    color 0.4 0.6 1.0
+    size 60
+    secondarySize 72
+    chance 0.4
+	attenuate 1
+}
+
+flickerlight DTFOG3
+{
+    color 0.4 0.6 1.0
+    size 36
+    secondarySize 48
+    chance 0.4
+	attenuate 1
+}
+
+flickerlight DTFOG4
+{
+    color 0.4 0.6 1.0
+    size 15
+    secondarySize 24
+    chance 0.4
+	attenuate 1
+}
+
+object TeleportFog
+{
+    frame TFOGA { light DTFOG1 }
+    frame TFOGB { light DTFOG2 }
+    frame TFOGC { light DTFOG2 }
+    frame TFOGD { light DTFOG2 }
+    frame TFOGE { light DTFOG3 }
+    frame TFOGF { light DTFOG4 }
+    frame TFOGI { light DTFOG4 }
+    frame TFOGJ { light DTFOG3 }
+}
+
+BrightMap Sprite SLIMA0
+{
+Map BMSLIMA0
+DisableFullBright
+}
+
+BrightMap Sprite SLIMB0
+{
+Map BMSLIMB0
+DisableFullBright
+}
+
+BrightMap Sprite SLIMC0
+{
+Map BMSLIMC0
+DisableFullBright
+}
+
+BrightMap Sprite SLIMD0
+{
+Map BMSLIMD0
+DisableFullBright
+}
+
+BrightMap Sprite SLIME0
+{
+Map BMSLIME0
+DisableFullBright
+}
+
+BrightMap Sprite SLIMF0
+{
+Map BMSLIMF0
+DisableFullBright
+}
+
+BrightMap Sprite SLIMG0
+{
+Map BMSLIMG0
+DisableFullBright
+}
+
+BrightMap Sprite SLIMH0
+{
+Map BMSLIMH0
+DisableFullBright
+}
+
+BrightMap Sprite SWSTA0
+{
+Map BMSLIMA0
+DisableFullBright
+}
+
+BrightMap Sprite SWSTB0
+{
+Map BMSLIMA0
+DisableFullBright
+}
+
+BrightMap Sprite SWSTC0
+{
+Map BMSLIMA0
+DisableFullBright
+}
+
+BrightMap Sprite SWSTD0
+{
+Map BMSLIMA0
+DisableFullBright
+}
+
+BrightMap Sprite SWSTE0
+{
+Map BMSLIMA0
+DisableFullBright
+}
+
+
+BrightMap Sprite SWSTF0
+{
+Map BMSLIMA0
+DisableFullBright
+}
+
+
+BrightMap Sprite SWSTG0
+{
+Map BMSLIMA0
+DisableFullBright
+}
+
+BrightMap Sprite SWSTH0
+{
+Map BMSLIMA0
+DisableFullBright
+}
+
+BrightMap Sprite SWSTI0
+{
+Map BMSLIMA0
+DisableFullBright
+}
+
+BrightMap Sprite SWSTJ0
+{
+Map BMSLIMA0
+DisableFullBright
+}
+
+BrightMap Sprite SWSTK0
+{
+Map BMSLIMA0
+DisableFullBright
+}
+
+pulselight QUAD
+{
+	color 1.0 0.0 1.0
+	size 40
+	secondarySize 42
+	interval 2.0
+	offset 0 16 0
+}
+
+object QuadDamage
+{
+	frame QUAD { light QUAD }
+}
+
+flickerlight BURNING1
+{
+    color 1.0 0.5 0.0
+    size 48
+    offset 0 28 0
+}
+
+flickerlight BURNING2
+{
+    color 1.0 0.5 0.0
+    size 32
+    offset 0 16 0
+}
+
+flickerlight BURNING3
+{
+    color 1.0 0.5 0.0
+    size 16
+    offset 0 8 0
+}
+object BurningAgent
+{
+	frame BURNA { light BURNING1 }
+	frame BURNB { light BURNING1 }
+	frame BURNC { light BURNING1 }
+	frame BURND { light BURNING1 }
+	frame BURNE { light BURNING1 }
+	frame BURNF { light BURNING1 }
+	frame BURNG { light BURNING1 }
+	frame BURNH { light BURNING1 }
+	frame BURNI { light BURNING1 }
+	frame BURNJ { light BURNING1 }
+	frame BURNK { light BURNING1 }
+	frame BURNL { light BURNING1 }
+	frame BURNM { light BURNING1 }
+	frame BURNN { light BURNING1 }
+	frame BURNO { light BURNING1 }
+	frame BURNP { light BURNING1 }
+	frame BURNQ { light BURNING1 }
+	frame BURNR { light BURNING1 }
+	frame BURNS { light BURNING1 }
+	frame BURNT { light BURNING2 }
+	frame BURNU { light BURNING3 }
+}
+
+pointlight HOTNAILS
+{
+    color 0.25 0.1 0.0
+    size 24
+}
+
+object MGNail
+{
+    frame NLPJA1 { light HOTNAILS }
+	frame NLPJA2A8 { light HOTNAILS }
+	frame NLPJA3A7 { light HOTNAILS }
+	frame NLPJA4A6 { light HOTNAILS }
+	frame NLPJA5 { light HOTNAILS }
+	frame SPRKA { light SPARK1 }
+	frame SPRKB { light SPARK2 }
+	frame SPRKC { light SPARK3 }
+	frame SPRKD { light SPARK4 }
+	frame SPRKE { light SPARK5 }
+	frame SPRKF { light SPARK6 }
+	frame SPRKG { light SPARK7 }
+}
+
+FlickerLight2 MissileTankAttack
+{
+Color 1.0 0.25 0.2
+Size 48
+SecondarySize 56
+Interval 1
+Offset 0 40 0
+}
+
+object TankExplosion 
+{
+	frame NKXPB0 { light BOOM1 }
+	frame NKXPC0 { light BOOM2 }
+	frame NKXPD0 { light BOOM3 }
+	frame NKXPE0 { light BOOM4 }
+	frame NKXPF0 { light BOOM5 }
+	frame NKXPG0 { light BOOM6 }
+	frame NKXPH0 { light BOOM7 }
+	frame NKXPI0 { light BOOM8 }
+	frame NKXPJ0 { light BOOM9 }
+	frame NKXPK0 { light BOOM10 }
+	frame NKXPL0 { light BOOM11 }
+	frame NKXPM0 { light BOOM12 }
+	frame NKXPN0 { light BOOM13 }
+	frame NKXPO0 { light BOOM14 }
+	frame NKXPP0 { light BOOM15 }
+	frame NKXPQ0 { light BOOM16 }
+	frame NKXPR0 { light BOOM17 }
+	frame NKXPS0 { light BOOM18 }
+	frame NKXPT0 { light BOOM19 }
+	frame NKXPU0 { light BOOM20 }
+	frame NKXPV0 { light BOOM21 }
+}
+
+object SmallTankExplosion 
+{
+	frame NKXPB0 { light BOOM1 }
+	frame NKXPC0 { light BOOM2 }
+	frame NKXPD0 { light BOOM3 }
+	frame NKXPE0 { light BOOM4 }
+	frame NKXPF0 { light BOOM5 }
+	frame NKXPG0 { light BOOM6 }
+	frame NKXPH0 { light BOOM7 }
+	frame NKXPI0 { light BOOM8 }
+	frame NKXPJ0 { light BOOM9 }
+	frame NKXPK0 { light BOOM10 }
+	frame NKXPL0 { light BOOM11 }
+	frame NKXPM0 { light BOOM12 }
+	frame NKXPN0 { light BOOM13 }
+	frame NKXPO0 { light BOOM14 }
+	frame NKXPP0 { light BOOM15 }
+	frame NKXPQ0 { light BOOM16 }
+	frame NKXPR0 { light BOOM17 }
+	frame NKXPS0 { light BOOM18 }
+	frame NKXPT0 { light BOOM19 }
+	frame NKXPU0 { light BOOM20 }
+	frame NKXPV0 { light BOOM21 }
+}
+
+pointlight RBOOM1
+{
+    color 1.0 1.0 1.0
+    size 96
+    offset 0 0 0
+}
+
+pointlight RBOOM2
+{
+    color 1.0 1.0 1.0
+    size 112
+    offset 0 0 0
+}
+
+pointlight RBOOM3
+{
+    color 1.0 1.0 1.0
+    size 128
+    offset 0 0 0
+}
+
+pointlight RBOOM4
+{
+    color 1.0 1.0 1.0
+    size 144
+    offset 0 0 0
+}
+
+pointlight RBOOM5
+{
+    color 1.0 1.0 1.0
+    size 128
+    offset 0 0 0
+}
+
+pointlight RBOOM6
+{
+   color 1.0 1.0 1.0
+    size 112
+    offset 0 0 0
+}
+
+pointlight RBOOM7
+{
+    color 1.0 1.0 1.0
+    size 96
+    offset 0 0 0
+}
+
+pointlight RBOOM8
+{
+    color 1.0 1.0 1.0
+    size 80
+    offset 0 0 0
+}
+
+pointlight RBOOM9
+{
+    color 1.0 1.0 1.0
+    size 64
+    offset 0 0 0
+} 
+
+pointlight TRACER
+{
+	color 1.0 0.5 0.0
+	size 24
+	offset 0 0 0
+	dontlightself 1
+}
+
+object ProjBullet
+{
+	frame TRCRA0 {light TRACER}
+}
+
+object DummyTracer
+{
+	frame TRCRA0 {light TRACER}
+}
+
+object Rattle
+{
+	frame RATL  { light RBOOM9 }
+	frame RTXPB0 { light RBOOM2 }
+	frame RTXPC0 { light RBOOM3 }
+	frame RTXPD0 { light RBOOM4 }
+	frame RTXPE0 { light RBOOM5 }
+	frame RTXPF0 { light RBOOM6 }
+	frame RTXPG0 { light RBOOM7 }
+	frame RTXPH0 { light RBOOM8 }
+	frame RTXPI0 { light RBOOM9 }
+}
+
+object BombBox
+{
+    frame BMBSA0 { light BOMB1 }
+}
+
+object PipeBombAmmo
+{
+    frame OBMBA0 { light BOMB1 }
+}
+
+brightmap flat BELEPAD1
+{
+	map "graphics/brightmaps/BMTELEPAD1.png"
+}
+
+brightmap flat BELEPAD2
+{
+	map "graphics/brightmaps/BMTELEPAD1.png"
+}
+
+brightmap flat BELEPAD3
+{
+	map "graphics/brightmaps/BMTELEPAD1.png"
+}
+
+brightmap flat BELEPAD4
+{
+	map "graphics/brightmaps/BMTELEPAD1.png"
+}
+
+brightmap flat BELEPAD5
+{
+	map "graphics/brightmaps/BMTELEPAD1.png"
+}
+
+brightmap flat BELEPAD6
+{
+	map "graphics/brightmaps/BMTELEPAD1.png"
+}
+
+brightmap flat BELEPAD7
+{
+	map "graphics/brightmaps/BMTELEPAD1.png"
+}
+
+brightmap flat BELEPAD8
+{
+	map "graphics/brightmaps/BMTELEPAD1.png"
+}

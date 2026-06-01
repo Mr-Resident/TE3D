@@ -1,0 +1,94 @@
+server int TE_slot5Spawning = 0;
+
+server int TE_slot5ammospawning = 0;
+
+server int TE_slot7spawning = 0;
+
+server int TE_automaticspawning = 0;
+
+server int TE_BulletSpawning = 0;
+
+user int TE_stupidrattler = 0;
+
+user int TE_WeaponLights = 1;
+
+server int TE_MenuMusic = 1;
+
+server int TE_HalloweenMode = 0;
+
+server int TE_Bonus1 = 1;
+
+server int TE_KeyVariants = 1;
+
+server int TE_slot6spawning = 0;
+
+server int TE_FPSLaser = 0;
+
+server int TE_WolfensteinSpawnChance = 25;
+
+server int TE_NailTrooperSpawnChance = 10;
+
+server int TE_BerserkerSpawnChance = 10;
+
+user int TE_MugshotToggle = 1;
+
+server int TE_slot6ammospawning2 = 0;
+
+server int TE_BulletBoxSpawning = 0;
+
+server int TE_slot6ammospawning = 0;
+
+server int TE_MeleeSpawning = 0;
+
+user int TE_LevelInfo = 1;
+
+server int TE_KillCommandMode = 1;
+
+server int TE_BlurSphereReplacer = 1;
+
+server int  TE_Doom1Compat = 0;
+
+server int  TE_GunTracers = 1;
+
+server int TE_BulletCasings = 1;
+
+server int  TE_GunSmoke = 1;
+
+server int  TE_FireFX = 1;
+
+server int  TE_PlasmaFX = 1;
+
+server int  TE_LaserFX = 1;
+
+server float TE_FootStepVolume = 0.7;
+
+server float TE_WeaponAmbientVolume = 1.0;
+
+server float TE_HadesVoiceVolume = 0.7;
+
+server int  TE_DeathMusic = 1;
+
+server int TE_BossMusic = 1;
+
+//server int TE_BossText = 1;
+
+server bool nashgore_permanentgore = false;
+server int nashgore_maxgore = 1024;
+server int nashgore_bloodtype = 0;
+server float nashgore_bloodmult = 1.0;
+server bool nashgore_spriteblood = false;
+server bool nashgore_bloodspurt = true;
+server int nashgore_gibtype = 0;
+server float nashgore_gibmult = 1.0;
+server bool nashgore_corpseblood = true;
+server bool nashgore_footprints = true;
+server int nashgore_footprinttype = 1;
+server bool nashgore_bloodtrail = true;
+server bool nashgore_deathflip = true;
+server bool nashgore_squish = true;
+server bool nashgore_icedeath = true;
+server bool nashgore_splat = true;
+server bool nashgore_gibbablecorpses = false;
+server bool nashgore_precisefloatcheck = false;
+server bool nashgore_slaughtermapmode = false;
+user float nashgore_bloodimpactsoundvolume = 0.55;

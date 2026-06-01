@@ -1,0 +1,61 @@
+$random items/coins	{COIN1 COIN2 COIN3 COIN4 COIN5}
+
+COIN1 COIN1
+COIN2 COIN2
+COIN3 COIN3
+COIN4 COIN4
+COIN5 COIN5
+
+items/bigmed BIGMEDUP
+
+items/pills PILLUP
+
+items/supercell SCELL1
+
+items/pistolbox PISTLBOX
+
+items/riflebox RIFLEBOX
+
+Flare/Light	FLARLITE
+Flare/Loop	FLARLOOP
+
+$Volume Flare/Light 0.5
+$Volume Flare/Loop 0.5
+$Limit Flare/Loop 5
+
+items/stealth	STLTHPWR
+
+items/shotgunshells DSDBLOAD
+
+$random misc/trip1 { LTRIP1 LTRIP2 LTRIP3 }
+
+LTRIP1 LTRIP1
+LTRIP2 LTRIP2
+LTRIP3 LTRIP3
+
+$random misc/trip2 { STRIP1 STRIP2 STRIP3 STRIP4 STRIP5 }
+
+STRIP1 STRIP1
+STRIP2 STRIP2
+STRIP3 STRIP3
+STRIP4 STRIP4
+STRIP5 STRIP5
+
+$random misc/trip3 { MTRIP1 MTRIP2 MTRIP3 MTRIP4 MTRIP5 }
+
+MTRIP1 MTRIP1
+MTRIP2 MTRIP2
+MTRIP3 MTRIP3
+MTRIP4 MTRIP4
+MTRIP5 MTRIP5
+
+items/nepetaprotection NEPPOWER
+
+$random items/cat	{ MEOW1 MEOW2 }
+
+MEOW1 MEOW1
+MEOW2 MEOW2
+
+misc/drumnbass	PigDrums
+
+$limit misc/drumnbass 1

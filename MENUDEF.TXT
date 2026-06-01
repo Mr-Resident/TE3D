@@ -1,0 +1,427 @@
+ListMenu "MainMenu"
+{
+		Size 480, 270
+		Position 0, 70
+		AnimatedTransition
+		Selector "GEAR1", -30, -8
+		CenterMenu
+		Font "BigFont", "DarkGray", "White"
+		CaptionItem "TAX EVASION 3D", "BigFont"
+		TextItem "New Game", "n", "PlayerclassMenu"
+		TextItem "Save Game", "s", "SaveGameMenu"
+		TextItem "Load Game", "l", "LoadGameMenu"
+		TextItem "Options", "o", "OptionsMenu"
+		TextItem "Tax Evasion 3D Options", "t", "TaxEvasionOptions"
+		TextItem "Exit Game", "q", "QuitMenu"
+}
+
+ListMenu "EpisodeMenu"
+{
+		AnimatedTransition
+		CenterMenu
+		Selector "GEAR1", -30, -8
+		Font "BigFont", "DarkGray", "White"
+		Size 480, 270
+		Position 360, 90
+		StaticTextCentered 240, 40, "Select an Episode", "White"
+}
+
+ListMenu "SkillMenu"
+{
+		StaticTextCentered 240, 40, "Select Difficulty", "White"
+		AnimatedTransition
+		Selector "GEAR1", -30, -8
+		Font "BigFont", "DarkGray", "White"
+		CenterMenu
+		Size 480, 270
+		Position 360, 90
+}
+
+OptionMenu "TaxEvasionOptions"
+{
+	AnimatedTransition
+	Title "TAX EVASION 3D OPTIONS"
+    Submenu "Weapon Options",		"WeaponOptions"
+	StaticText ""
+	Submenu "NPC Options",		"NPCOptions"
+	StaticText ""
+	Submenu "Audio Options", "AudioOptions"
+	StaticText " "
+	Submenu "HUD Options", "TE_HUDOptions"
+	StaticText " "
+	Submenu "Fun Options",		"FunOptions"
+	StaticText ""
+	Submenu "Visual Options",	"VisualOptions"
+	StaticText ""
+	Submenu "Nash Gore Options",			"NashGoreOptionMenu"
+	StaticText " "
+	Option "Health Bonus Type:", "TE_Bonus1", "Bonus1Value"
+	StaticText "Vials give 2HP and overcharge to 200.","DarkGray"
+	StaticText "Food gives 1HP and overcharges to 250.","DarkGray"
+	StaticText " "
+	Option "Key Variety:", "TE_KeyVariants", "OnOff"
+	StaticText "Toggles a chance for keys to look visually different.","DarkGray"
+}
+
+OptionValue "Bonus1Value"
+{
+	0, "Randomized"
+	1, "Vials"
+    2, "Food"
+}
+
+OptionValue "FPSLaserValue"
+{
+	0, "Fancy"
+	1, "Fast"
+}
+
+OptionValue "Slot5spawnerValue"
+{
+	0, "Randomized"
+	1, "Beestinger Launcher"
+    2, "Remote Bombs"
+}
+
+OptionValue "Slot6SpawningValue"
+{
+	0, "Randomized"
+	1, "Schockgewehr"
+    2, "Laser Rifle"
+}
+
+OptionValue "Slot5AmmoValue"
+{
+	0, "Randomized"
+	1, "Rockets"
+    2, "Bombs"
+}
+
+OptionValue "Slot4SpawningValue"
+{
+	0, "Randomized"
+	1, "Rifle"
+    2, "Cess Nailgun"
+}
+
+
+OptionValue "BulletAmmoValue"
+{
+	0, "Randomized"
+	1, "Pistol Ammo"
+    2, "Rifle Ammo"
+	3, "Nailgun Ammo"
+}
+
+OptionValue "6AmmoValue"
+{
+	0, "Randomized"
+	1, "Cells"
+    2, "Supercells"
+}
+
+OptionValue "6AmmoValue2"
+{
+	0, "Randomized"
+	1, "Cells"
+    2, "Supercells"
+}
+
+OptionValue "7SpawningValue"
+{
+	0, "Randomized"
+	1, "Bone Rattler"
+    2, "Railgun"
+}
+
+OptionValue "MeleeSpawningValue"
+{
+	0, "Randomized"
+	1, "1200v Shocker"
+    2, "Fire Axe"
+}
+
+OptionMenu "NPCOptions"
+
+{
+AnimatedTransition
+   Title "NPC OPTIONS"
+   StaticText "Customize NPC aspects here.","Sapphire"
+   StaticText ""
+   StaticText ""
+   StaticText "-----NPC OPTIONS-----","Sapphire"
+   StaticText ""
+   Option "Clean Kill Command:", "TE_KillCommandMode", "OnOff"
+   StaticText "Makes enemies disappear when using the 'kill' command.","DarkGray"
+   StaticText ""
+   Option "Boss Music:", "TE_BossMusic", "OnOff"
+   StaticText "Toggles music for bosses. They'll bury you in a lunchbox!","DarkGray"
+   StaticText ""
+   /*Option "Boss Text:", "TE_BossText", "OnOff"
+   StaticText "Toggles text popup when killing bosses.","DarkGray"
+   StaticText ""
+   */
+   StaticText "-----NPC SPAWNING-----","Sapphire"
+   StaticText "Changing these options requires a map restart for effect.","DarkGray"
+   StaticText ""
+   Slider "Soldier Replacement Chance:", "TE_NailTrooperSpawnChance",0,100,1
+   StaticText "Chance for Nail Troopers to replace Soldiers.","DarkGray"
+   StaticText ""
+   Slider "Shock Trooper Replacement Chance:", "TE_BerserkerSpawnChance",0,100,1
+   StaticText "Chance for Berserkers to replace Shock Troopers.","DarkGray"
+   StaticText ""
+   Slider "SS Replacement Chance:", "TE_WolfensteinSpawnChance",0,100,1
+   StaticText "Chance for SS to replace Guards in Wolfenstein Levels.","DarkGray"
+   StaticText ""
+}
+
+OptionMenu "VisualOptions"
+
+{
+	AnimatedTransition
+	Title "VISUAL OPTIONS"
+	StaticText "Customize various visual effects.","Sapphire"
+	StaticText ""
+	StaticText ""
+	StaticText "-----ENVIRONMENT-----"
+	StaticText ""
+	Option "Fire Effects:", "TE_FireFX", "OnOff"
+	StaticText ""
+	Option "Plasma Effects:", "TE_PlasmaFX", "OnOff"
+	StaticText ""
+	Option "Laser Effects:", "TE_LaserFX", "OnOff"
+	StaticText ""
+	StaticText "-----WEAPONS-----","Sapphire"
+	StaticText ""
+	Option "Bullet Tracers:", "TE_GunTracers", "OnOff"
+	StaticText ""
+	Option "Ejected Casings:", "TE_BulletCasings", "OnOff"
+	StaticText ""
+	Option "Gun Smoke:", "TE_GunSmoke", "OnOff"
+	StaticText ""
+	Option "Weapon Lights:", "TE_WeaponLights", "OnOff"
+	StaticText ""
+	Option "Laser Type:", "TE_FPSLaser", "FPSLaserValue"
+	StaticText "Fancy: Standard laser particles.","DarkGray"
+	StaticText "Fast: Simplified laser particles for slower machines.","DarkGray"
+	StaticText ""
+}
+
+OptionMenu "TE_HUDOptions"
+
+{
+AnimatedTransition
+   Title "HUD OPTIONS"
+   StaticText "Tweak your HUD here.","Sapphire"
+   StaticText ""
+   StaticText ""
+  Option "Mugshot:", "TE_MugshotToggle", "OnOff"
+StaticText ""
+Option "Level Info:", "TE_LevelInfo", "OnOff"
+StaticText ""
+}
+
+OptionValue "TE_MenuMusicValue"
+{
+	1, "Rise of the Triad"
+	2, "Doomwave"
+    3, "Escape from New York"
+	4, "Aliens of Gold"
+	5, "Rise of the Triad (Halloween)"
+}
+
+OptionMenu "AudioOptions"
+
+{
+AnimatedTransition
+   Title "AUDIO OPTIONS"
+   StaticText "Tweak aspects of the mod's audio.","Sapphire"
+   StaticText ""
+   StaticText ""
+   StaticText "-----AUDIO OPTIONS-----","Sapphire"
+   StaticText ""
+   Option "Menu Music:", "TE_MenuMusic", "TE_MenuMusicValue"
+   StaticText "Choose the menu music.","DarkGray"
+   StaticText ""
+   Option "Death Music:", "TE_DeathMusic", "OnOff"
+   StaticText "Changes music on death.","DarkGray"
+   StaticText ""
+Slider "Enemy Footstep Volume:", "TE_FootStepVolume",0.0,1.0,0.05,1
+  StaticText "Volume for enemy footseps.","DarkGray"
+StaticText ""
+Slider "Weapon Ambient Volume:", "TE_WeaponAmbientVolume",0.0,1.0,0.05,1
+  StaticText "Volume for ambient sounds on weapons. Does not apply to firing sounds.","DarkGray"
+StaticText ""
+Slider "Hades Voice:", "TE_HadesVoiceVolume",0.0,1.0,0.05,1
+  StaticText "Adjust or disable the Hades' voice lines.","DarkGray"
+StaticText ""
+}
+
+OptionMenu "WeaponOptions"
+
+{
+AnimatedTransition
+   Title "WEAPON OPTIONS"
+   StaticText "Customize weapon options here.","Sapphire"
+   StaticText ""
+   StaticText ""
+   StaticText ""
+   StaticText "-----WEAPON SPAWNING-----","Sapphire"
+   StaticText "Changing these options requires a map restart for effect.","DarkGray"
+   StaticText ""
+Option "Melee:", "TE_MeleeSpawning", "meleespawningvalue"
+  StaticText ""
+  Option "Slot 4:", "TE_automaticspawning", "Slot4spawningValue"
+  Option "Ammo Spawning (small):", "TE_BulletSpawning", "BulletAmmoValue"
+  Option "Ammo Spawning (large):", "TE_BulletBoxSpawning", "BulletAmmoValue"
+  StaticText ""
+  Option "Slot 5:", "TE_Slot5Spawning", "Slot5spawnerValue"
+  Option "Ammo Spawning:", "TE_Slot5AmmoSpawning", "Slot5AmmoValue"
+  StaticText ""
+  Option "Slot 6:", "TE_slot6spawning", "Slot6spawningValue"
+  Option "Ammo Spawning (small):", "TE_slot6ammospawning2", "6AmmoValue2"
+  Option "Ammo Spawning (large):", "TE_slot6ammospawning", "6AmmoValue"
+  StaticText ""
+  Option "Slot 7:", "TE_slot7spawning", "7SpawningValue"
+  StaticText ""
+  Option "Doom 1 Compatibility:", "TE_Doom1Compat", "OnOff"
+  StaticText "Toggles a chance to replace regular shotguns with automatic shotguns.","DarkGray"
+StaticText ""
+}
+
+OptionMenu "FunOptions"
+
+{
+	AnimatedTransition
+	Title "FUN OPTIONS"
+	StaticText "Assorted goofy options for various things.","Sapphire"
+	StaticText ""
+	StaticText ""
+	Option "Dumb Rattler:", "TE_stupidrattler", "OnOff"
+	StaticText "Toggles a chance for the Rattler to fire horribly wrong.","DarkGray"
+	StaticText " "
+	Option "Blursphere Replacements:", "TE_BlurSphereReplacer", "OnOff"
+	StaticText "Rare, random replacements for the blursphere stand-in.","DarkGray"
+	StaticText " "
+	StaticText "FESTIVE FEATURES","Sapphire"
+	Option "Halloween Mode:", "TE_HalloweenMode", "OnOff"
+	StaticText "Toggles spawning for various spooky actors.","DarkGray"
+	StaticText " "
+}
+
+ListMenu "PlayerclassMenu"
+{
+		NetgameMessage "$NEWGAME"
+		StaticTextCentered 160, 15, "Select Class", "White"
+		Font "BigFont", "DarkGray", "White"
+		Selector "GEAR1", -30, -8
+		Position 48, 63
+		PlayerDisplay 220, 63, "20 00 00", "80 00 40"
+		MouseWindow 0, 220
+		AnimatedTransition
+}
+	
+	
+	
+	
+	
+	
+AddOptionMenu "OptionsMenu"
+{
+	StaticText "NashGore NEXT v1.0"
+	Submenu "$OPTMNU_NASHGORE", "NashGoreOptionMenu"
+	StaticText ""
+}
+
+AddOptionMenu "OptionsMenuSimple"
+{
+	StaticText "NashGore NEXT v1.0"
+	Submenu "$OPTMNU_NASHGORE", "NashGoreOptionMenu"
+	StaticText ""
+}
+
+OptionMenu "NashGoreOptionMenu"
+{
+	Class "NashGoreOptionMenu"
+	Title "$NASHGOREMNU_TITLE"
+	Position -32
+
+	StaticText ""
+
+	StaticText "$NASHGOREMNU_BLOOD_TITLE", 1
+	NashGoreOption "$NASHGOREMNU_BLOOD_TYPE",		"$NASHGOREMNU_HELPTEXT_BLOOD_TYPE",			"nashgore_bloodtype",	"NashGoreBloodTypes"
+	NashGoreSlider "$NASHGOREMNU_BLOOD_AMOUNT",		"$NASHGOREMNU_HELPTEXT_BLOOD_AMOUNT",		"nashgore_bloodmult",	0.0, 10.0, 0.1, 1
+	NashGoreOption "$NASHGOREMNU_BLOOD_SPRITES",	"$NASHGOREMNU_HELPTEXT_BLOOD_SPRITES",		"nashgore_spriteblood",	"NashGoreBloodSpriteValues"
+	NashGoreOption "$NASHGOREMNU_BLOOD_SPURTS",		"$NASHGOREMNU_HELPTEXT_BLOOD_SPURTS",		"nashgore_bloodspurt",	"OnOff"
+
+	StaticText ""
+
+	StaticText "$NASHGOREMNU_GIB_TITLE", 1
+	NashGoreOption "$NASHGOREMNU_GIB_TYPE",			"$NASHGOREMNU_HELPTEXT_GIB_TYPE",			"nashgore_gibtype",		"NashGoreGibTypes"
+	NashGoreSlider "$NASHGOREMNU_GIB_AMOUNT",		"$NASHGOREMNU_HELPTEXT_GIB_AMOUNT",			"nashgore_gibmult",		0.0, 10.0, 0.1, 1
+
+	StaticText ""
+
+	StaticText "$NASHGOREMNU_MISC_TITLE", 1
+	NashGoreSlider "$NASHGOREMNU_MISC_MAXGORE",				"$NASHGOREMNU_HELPTEXT_MISC_MAXGORE",				"nashgore_maxgore",				0, 5000, 1, 0
+	NashGoreOption "$NASHGOREMNU_MISC_PERMAGORE",			"$NASHGOREMNU_HELPTEXT_MISC_PERMAGORE",				"nashgore_permanentgore",		"OnOff"
+	NashGoreOption "$NASHGOREMNU_MISC_CORPSEBLOOD",			"$NASHGOREMNU_HELPTEXT_MISC_CORPSEBLOOD",			"nashgore_corpseblood",			"OnOff"
+	NashGoreOption "$NASHGOREMNU_MISC_BLOODTRAIL",			"$NASHGOREMNU_HELPTEXT_MISC_BLOODTRAIL",			"nashgore_bloodtrail",			"OnOff"
+	NashGoreOption "$NASHGOREMNU_MISC_FOOTPRINTS",			"$NASHGOREMNU_HELPTEXT_MISC_FOOTPRINTS",			"nashgore_footprints",			"OnOff"
+	NashGoreOption "$NASHGOREMNU_MISC_FOOTPRINTTYPE",		"$NASHGOREMNU_HELPTEXT_MISC_FOOTPRINTTYPE",			"nashgore_footprinttype",		"NashGoreFootprintTypeValues"
+	NashGoreOption "$NASHGOREMNU_MISC_DEATHFLIP",			"$NASHGOREMNU_HELPTEXT_MISC_DEATHFLIP",				"nashgore_deathflip",			"OnOff"
+	NashGoreOption "$NASHGOREMNU_MISC_SQUISH",				"$NASHGOREMNU_HELPTEXT_MISC_SQUISH",				"nashgore_squish",				"OnOff"
+	NashGoreOption "$NASHGOREMNU_MISC_ICEDEATH",			"$NASHGOREMNU_HELPTEXT_MISC_ICEDEATH",				"nashgore_icedeath",			"OnOff"
+	NashGoreOption "$NASHGOREMNU_MISC_SPLAT",				"$NASHGOREMNU_HELPTEXT_MISC_SPLAT",					"nashgore_splat",				"OnOff"
+	NashGoreOption "$NASHGOREMNU_MISC_GIBCORPSE",			"$NASHGOREMNU_HELPTEXT_MISC_GIBCORPSE",				"nashgore_gibbablecorpses",		"OnOff"
+	NashGoreOption "$NASHGOREMNU_MISC_PRECISEFLOATCHECK",	"$NASHGOREMNU_HELPTEXT_MISC_PRECISEFLOATCHECK",		"nashgore_precisefloatcheck",	"OnOff"
+	NashGoreOption "$NASHGOREMNU_MISC_SLAUGHTERMAP",		"$NASHGOREMNU_HELPTEXT_MISC_SLAUGHTERMAP",			"nashgore_slaughtermapmode",	"OnOff"
+
+	StaticText ""
+
+	StaticText "$$OPTMNU_SOUND", 1
+	NashGoreSlider "$NASHGOREMNU_SOUND_BLOODIMPACTVOLUME",	"$NASHGOREMNU_HELPTEXT_SOUND_BLOODIMPACTVOLUME", "nashgore_bloodimpactsoundvolume", 0.0, 1.0, 0.1, 2
+
+	StaticText ""
+
+	StaticText "$NASHGOREMNU_CONTROLS_TITLE", 1
+	StaticTextSwitchable "$CNTRLMNU_SWITCHTEXT1", "$CNTRLMNU_SWITCHTEXT2", "ControlMessage"
+	NashGoreControl "$NASHGOREMNU_CONTROLS_CLEARGORE", "$NASHGOREMNU_HELPTEXT_CONTROLS_CLEARGORE", "netevent EV_ClearGore"
+
+	StaticText ""
+
+	SafeCommand "$NASHGOREMNU_MISC_CLEARGORENOW",			"netevent EV_ClearGore"
+	SafeCommand "$OPTMNU_DEFAULTS",							"netevent EV_NashGore_ResetToDefault"
+	/*
+	StaticText ""
+	// uninstall feature intentionally disabled for the time being. it doesn't work properly.
+	SafeCommand "$NASHGOREMNU_MISC_UNINSTALL",				"netevent EV_NashGore_Uninstall"
+	*/
+}
+
+OptionValue "NashGoreBloodTypes"
+{
+	0, "$NASHGOREMNU_DEFAULT"
+	1, "$NASHGOREMNU_BLOOD_TYPE_CLASSIC"
+	2, "$NASHGOREMNU_VANILLA"
+}
+
+OptionValue "NashGoreBloodSpriteValues"
+{
+	0, "$NASHGOREMNU_BLOOD_SPRITE_DECALS"
+	1, "$NASHGOREMNU_BLOOD_SPRITE_SPRITES"
+}
+
+OptionValue "NashGoreGibTypes"
+{
+	0, "$NASHGOREMNU_DEFAULT"
+	1, "$NASHGOREMNU_GIB_TYPE_NOSTICKYGIBS"
+	2, "$NASHGOREMNU_VANILLA"
+}
+
+OptionValue "NashGoreFootprintTypeValues"
+{
+	0, "$NASHGOREMNU_FOOTPRINT_TYPE_TREADEDBOOTS"
+	1, "$NASHGOREMNU_FOOTPRINT_TYPE_GENERICSHOES"
+	2, "$NASHGOREMNU_FOOTPRINT_TYPE_BAREFOOTHUMAN"
+}

@@ -1,0 +1,617 @@
+colorchanger RailColorShift1
+{
+   Color "10 80 99"
+   FadeStart 0.0
+   FadeTime 0.2
+}
+
+colorchanger RailColorShift2
+{
+   Color "10 50 99"
+   FadeStart 0.2
+   FadeTime 0.2
+}
+
+colorchanger RailColorShift3
+{
+   Color "10 80 99"
+   FadeStart 0.4
+   FadeTime 0.2
+}
+
+colorchanger RailColorShift4
+{
+   Color "10 50 99"
+   FadeStart 0.6
+   FadeTime 0.2
+}
+
+colorchanger RailColorShift5
+{
+   Color "10 80 99"
+   FadeStart 0.8
+   FadeTime 0.2
+}
+
+colorchanger RailColorShift6
+{
+   Color "10 50 99"
+   FadeStart 1.0
+   FadeTime 1.0
+}
+
+Combiner RailgunPulsingFade
+{
+   GoAway2
+   RailColorShift1
+   RailColorShift2
+   RailColorShift3
+   RailColorShift4
+   RailColorShift5
+   RailColorShift6
+}
+
+decal TERailScorch1
+{
+	pic BFGSCRC1
+	shade "00 00 00"
+	randomflipx
+	randomflipy
+	x-scale 0.4
+	y-scale 0.4
+}
+
+decal TERailScorch2
+{
+	pic TERailSCRC2
+	shade "00 00 00"
+	randomflipx
+	randomflipy
+	x-scale 0.4
+	y-scale 0.4
+}
+
+decal TEAxeCut1
+{
+	pic AxeCut1
+	shade "00 00 00"
+	x-scale 0.7
+	y-scale 0.7
+}
+
+decal TEAxeCut2
+{
+	pic AxeCut2
+	shade "00 00 00"
+	x-scale 0.7
+	y-scale 0.7
+}
+
+decalgroup TEAxeCut
+{
+	TEAxeCut1	1
+	TEAxeCut2	1
+}
+
+decalgroup TERailScorch
+{
+	TERailScorch1	1
+	TERailScorch2	1
+}
+
+decal TERailLightning1
+{
+	pic BFGLITE1
+	shade "10 50 99"
+	fullbright
+	randomflipx
+	animator RailgunPulsingFade
+	lowerdecal BFGScorch
+	x-scale 0.7
+	y-scale 0.7
+}
+
+decal TERailLightning2
+{
+	pic BFGLITE2
+	shade "10 50 99"
+	fullbright
+	randomflipy
+	animator RailgunPulsingFade
+	lowerdecal BFGScorch
+	x-scale 0.7
+	y-scale 0.7
+}
+
+decalgroup TERailLightning
+{
+	TERailLightning1	1
+	TERailLightning2	1
+}
+
+decal LaserScorchLower1
+{
+	pic PLASMA1
+	shade "00 00 00"
+	x-scale 0.4
+	y-scale 0.4
+	randomflipx
+	randomflipy
+}
+
+decal LaserScorch1
+{
+	pic PLSSA0
+	add 1.0
+	x-scale 0.4
+	y-scale 0.4
+	fullbright
+	animator GoAway
+	lowerdecal LaserScorchLower1
+}
+
+decal LaserScorchLower2
+{
+	pic PLASMA2
+	shade "00 00 00"
+	x-scale 0.4
+	y-scale 0.4
+	randomflipx
+	randomflipy
+}
+
+decal LaserScorch2
+{
+	pic PLSSB0
+	add 1.0
+	x-scale 0.4
+	y-scale 0.4
+	fullbright
+	animator GoAway
+	lowerdecal LaserScorchLower2
+}
+
+decalgroup LaserScorchLower
+{
+	PlasmaScorchLower1	1
+	PlasmaScorchLower2	1
+}
+
+decalgroup LaserScorch
+{
+	LaserScorch1	1
+	LaserScorch2	1
+}
+
+decal ToasterScorch
+{
+	pic SCORCHT
+	shade "00 00 00"
+	x-scale 0.5
+	y-scale 0.5
+	randomflipx
+	randomflipy
+}
+
+Decal RedRailScorchLower1
+{
+	Pic CBALSCR1
+	Shade "00 00 00"
+	X-Scale 0.1
+	Y-Scale 0.1
+	RandomFlipX
+	RandomFlipY
+}
+
+Decal RedRailScorchLower2
+{
+	Pic CBALSCR2
+	Shade "00 00 00"
+	X-scale 0.1
+	Y-scale 0.1
+	RandomFlipX
+	RandomFlipY
+}
+
+DecalGroup RedRailScorchLower
+{
+	RedRailScorchLower1 1
+	RedRailScorchLower2 1
+}
+
+
+
+Decal RedRailScorch1
+{
+	Pic CBALSCR1
+	Shade "56 00 00"
+	FullBright
+	X-Scale 0.2
+	Y-Scale 0.2
+	Animator GoAway
+	LowerDecal RedRailScorchLower
+}
+
+Decal RedRailScorch2
+{
+	Pic CBALSCR2
+	Shade "56 00 00"
+	FullBright
+	X-Scale 0.2
+	Y-Scale 0.2
+	Animator GoAway
+	LowerDecal RedRailScorchLower
+}
+
+DecalGroup RedRailScorch
+{
+	RedRailScorch1 1
+	RedRailScorch2 1
+}
+
+decal BFGLightning1
+{
+	pic BFGLITE1
+	shade "80 80 ff"
+	fullbright
+	randomflipx
+	animator GoAway2
+	lowerdecal BFGScorch
+}
+
+decal BFGLightning2
+{
+	pic BFGLITE2
+	shade "80 80 ff"
+	fullbright
+	randomflipy
+	animator GoAway2
+	lowerdecal BFGScorch
+}
+
+decal BDBulletChip1
+{
+	pic CHIZ1
+	x-scale 0.75
+	y-scale 0.75
+	randomflipx
+}
+
+decal BDBulletChip2
+{
+	pic CHIZ2
+	x-scale 0.6
+	y-scale 0.6
+	randomflipx
+}
+
+decal BDBulletChip3
+{
+	pic CHIZ3
+	x-scale 0.6
+	y-scale 0.6
+	randomflipx
+}
+
+decal BDBulletChip4
+{
+	pic CHIZ4
+	x-scale 0.7
+	y-scale 0.7
+	randomflipx
+}
+
+
+decalgroup BulletChip
+{
+	BDBulletChip1	1
+	BDBulletChip2	1
+	BDBulletChip3	1
+	BDBulletChip4	1
+}
+
+//===========================================================================
+//
+//
+//
+//===========================================================================
+
+Fader Bye
+{
+	DecayStart 30.0
+	DecayTime 10.0
+}
+
+Stretcher Stretchy
+{
+	GoalY 1.5
+	StretchStart 0.001
+	StretchTime 15.0
+}
+
+Slider Slidey
+{
+	DistY -20
+	SlideStart 0.001
+	SlideTime 15.0
+}
+
+Combiner Yucky
+{
+	Stretchy
+	Slidey
+	//Bye
+}
+
+//===========================================================================
+//
+//
+//
+//===========================================================================
+
+Fader NoBlood
+{
+	DecayStart 0
+	DecayTime 0
+}
+
+//===========================================================================
+//
+//
+//
+//===========================================================================
+
+Decal NoBlood
+{
+	Pic "TNT1A0"
+	Animator NoBlood
+}
+
+Decal NashGoreBloodDrip
+{
+	Pic "graphics/decals/NashGoreBloodDrip.png"
+	OpaqueBlood
+	X-Scale 1.0
+	Y-Scale 0.02
+	RandomFlipX
+	Animator Yucky
+}
+
+//===========================================================================
+//
+// Blood Splats
+//
+//===========================================================================
+
+// With drips
+
+Decal NashGoreBloodSplat01
+{
+	Pic "graphics/decals/NashGoreBloodSplat01.png"
+	OpaqueBlood
+	RandomFlipX
+	RandomFlipY
+	LowerDecal "NashGoreBloodDrip"
+}
+
+Decal NashGoreBloodSplat02
+{
+	Pic "graphics/decals/NashGoreBloodSplat02.png"
+	OpaqueBlood
+	RandomFlipX
+	RandomFlipY
+	LowerDecal "NashGoreBloodDrip"
+}
+
+Decal NashGoreBloodSplat03
+{
+	Pic "graphics/decals/NashGoreBloodSplat03.png"
+	OpaqueBlood
+	RandomFlipX
+	RandomFlipY
+	LowerDecal "NashGoreBloodDrip"
+}
+
+Decal NashGoreBloodSplat04
+{
+	Pic "graphics/decals/NashGoreBloodSplat04.png"
+	OpaqueBlood
+	RandomFlipX
+	RandomFlipY
+	LowerDecal "NashGoreBloodDrip"
+}
+
+Decal NashGoreBloodSplat05
+{
+	Pic "graphics/decals/NashGoreBloodSplat05.png"
+	OpaqueBlood
+	RandomFlipX
+	RandomFlipY
+	LowerDecal "NashGoreBloodDrip"
+}
+
+Decal NashGoreBloodSplat06
+{
+	Pic "graphics/decals/NashGoreBloodSplat06.png"
+	OpaqueBlood
+	RandomFlipX
+	RandomFlipY
+	LowerDecal "NashGoreBloodDrip"
+}
+
+Decal NashGoreBloodSplat07
+{
+	Pic "graphics/decals/NashGoreBloodSplat07.png"
+	OpaqueBlood
+	RandomFlipX
+	RandomFlipY
+	LowerDecal "NashGoreBloodDrip"
+}
+
+Decal NashGoreBloodSplat08
+{
+	Pic "graphics/decals/NashGoreBloodSplat08.png"
+	OpaqueBlood
+	RandomFlipX
+	RandomFlipY
+	LowerDecal "NashGoreBloodDrip"
+}
+
+Decal NashGoreBloodSplat09
+{
+	Pic "graphics/decals/NashGoreBloodSplat09.png"
+	OpaqueBlood
+	RandomFlipX
+	RandomFlipY
+	LowerDecal "NashGoreBloodDrip"
+}
+
+Decal NashGoreBloodSplat10
+{
+	Pic "graphics/decals/NashGoreBloodSplat10.png"
+	OpaqueBlood
+	RandomFlipX
+	RandomFlipY
+	LowerDecal "NashGoreBloodDrip"
+}
+
+// No drips
+
+Decal NashGoreBloodSplat01_NoDrip
+{
+	Pic "graphics/decals/NashGoreBloodSplat01.png"
+	OpaqueBlood
+	RandomFlipX
+	RandomFlipY
+}
+
+Decal NashGoreBloodSplat02_NoDrip
+{
+	Pic "graphics/decals/NashGoreBloodSplat02.png"
+	OpaqueBlood
+	RandomFlipX
+	RandomFlipY
+}
+
+Decal NashGoreBloodSplat03_NoDrip
+{
+	Pic "graphics/decals/NashGoreBloodSplat03.png"
+	OpaqueBlood
+	RandomFlipX
+	RandomFlipY
+}
+
+Decal NashGoreBloodSplat04_NoDrip
+{
+	Pic "graphics/decals/NashGoreBloodSplat04.png"
+	OpaqueBlood
+	RandomFlipX
+	RandomFlipY
+}
+
+Decal NashGoreBloodSplat05_NoDrip
+{
+	Pic "graphics/decals/NashGoreBloodSplat05.png"
+	OpaqueBlood
+	RandomFlipX
+	RandomFlipY
+}
+
+Decal NashGoreBloodSplat06_NoDrip
+{
+	Pic "graphics/decals/NashGoreBloodSplat06.png"
+	OpaqueBlood
+	RandomFlipX
+	RandomFlipY
+}
+
+Decal NashGoreBloodSplat07_NoDrip
+{
+	Pic "graphics/decals/NashGoreBloodSplat07.png"
+	OpaqueBlood
+	RandomFlipX
+	RandomFlipY
+}
+
+Decal NashGoreBloodSplat08_NoDrip
+{
+	Pic "graphics/decals/NashGoreBloodSplat08.png"
+	OpaqueBlood
+	RandomFlipX
+	RandomFlipY
+}
+
+Decal NashGoreBloodSplat09_NoDrip
+{
+	Pic "graphics/decals/NashGoreBloodSplat09.png"
+	OpaqueBlood
+	RandomFlipX
+	RandomFlipY
+}
+
+Decal NashGoreBloodSplat10_NoDrip
+{
+	Pic "graphics/decals/NashGoreBloodSplat10.png"
+	OpaqueBlood
+	RandomFlipX
+	RandomFlipY
+}
+
+//===========================================================================
+//
+// Blood Smears
+//
+//===========================================================================
+
+Decal NashGoreBloodSmear01
+{
+	Pic "graphics/decals/NashGoreBloodSmear01.png"
+	OpaqueBlood
+	RandomFlipX
+	Animator Yucky
+}
+
+Decal NashGoreBloodSmear02
+{
+	Pic "graphics/decals/NashGoreBloodSmear02.png"
+	OpaqueBlood
+	RandomFlipX
+	Animator Yucky
+}
+
+//===========================================================================
+//
+//
+//
+//===========================================================================
+
+DecalGroup BloodSplat
+{
+	NashGoreBloodSplat01 1
+	NashGoreBloodSplat02 2
+	NashGoreBloodSplat03 2
+	NashGoreBloodSplat04 1
+	NashGoreBloodSplat05 1
+	NashGoreBloodSplat06 2
+	NashGoreBloodSplat07 2
+	NashGoreBloodSplat08 1
+	NashGoreBloodSplat09 2
+	NashGoreBloodSplat10 1
+
+	NashGoreBloodSplat01_NoDrip 2
+	NashGoreBloodSplat02_NoDrip 3
+	NashGoreBloodSplat03_NoDrip 3
+	NashGoreBloodSplat04_NoDrip 2
+	NashGoreBloodSplat05_NoDrip 2
+	NashGoreBloodSplat06_NoDrip 3
+	NashGoreBloodSplat07_NoDrip 3
+	NashGoreBloodSplat08_NoDrip 2
+	NashGoreBloodSplat09_NoDrip 3
+	NashGoreBloodSplat10_NoDrip 2
+}
+
+DecalGroup BloodSmear
+{
+	NashGoreBloodSmear01 1
+	NashGoreBloodSmear02 1
+}

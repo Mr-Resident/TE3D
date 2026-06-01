@@ -1,0 +1,119 @@
+
+GameInfo
+{
+   playerclasses = "Evader"
+	
+	StatScreen_MapNameFont = "BIGFONT", "White"
+	StatScreen_FinishedFont = "BIGFONT", "White"
+	StatScreen_EnteringFont = "BIGFONT", "White"
+	StatScreen_ContentFont = "BIGFONT", "White"
+	
+   AddEventHandlers = "NashGoreHandler"
+   AddEventHandlers = "NashMoveHandler"
+   StatScreen_Single = "EvasionStatusScreen"
+   
+   IntermissionCounter = false
+   
+   TitleMusic = "RISE"
+   IntermissionMusic = "EVADER"
+   
+}
+
+clearskills
+
+skill baby
+{
+   AutoUseHealth
+   AmmoFactor = 2
+   DamageFactor = 0.5
+   EasyBossBrain
+   SpawnFilter = Baby
+   Name = "I can't handle the recoil!"
+   Key = "i"
+   textcolor = olive
+}
+
+skill easy
+{
+	SpawnFilter = easy
+	Key = "h"
+	Name = "Ow, Bullets Hurt!"
+	DefaultSkill
+	textcolor = green
+}
+
+skill normal
+{
+	SpawnFilter = Normal
+	Key = "h"
+	Name = "Armed and Dangerous"
+	DefaultSkill
+	textcolor = white
+}
+
+skill hard
+{
+	SpawnFilter = Hard
+	Name = "Top-of-the-Line Headhunter"
+	Key = "u"
+	textcolor = brick
+}
+
+skill nightmare
+{
+	DamageFactor = 1.25
+	HealthFactor = 0.8
+	ArmorFactor = 0.8
+	AmmoFactor = 0.8
+	FastMonsters
+	DisableCheats
+	SpawnFilter = Nightmare
+	Name = "Man-Sized Apocalypse"
+	MustConfirm = "Enemies are faster and their attacks hurt a bit more than usual. Pickups aren't as fruitful."
+	Key = "n"
+	textcolor = red
+}
+
+skill AreYouKidding
+{
+   DamageFactor = 4.0
+   MonsterHealth = 0.5
+   FriendlyHealth = 0.4
+   HealthFactor = 1.5
+   ArmorFactor = 0.5
+   ACSReturn = 32
+   FastMonsters
+   DisableCheats
+   SpawnFilter = Nightmare
+   name = "Senseless Realism"
+   replaceactor = "ClipBox","BulletsSpawner"
+   replaceactor = "ShellBox","ShotgunShells"
+   replaceactor = "Stimkit","Stim"
+   replaceactor = "BrassCellPack", "BrassCell"
+   replaceactor = "Chainsaw","FireAxe"
+   replaceactor = "Zombieman","DoomImp"
+   replaceactor = "DoomImp","ShotgunGuy"
+   replaceactor = "ShotgunGuy","ChaingunGuy"
+   mustconfirm = "Downgraded spawns, stronger enemies, extreme damage. Designed for the worthy."
+   textcolor = darkred
+}
+
+map TITLEMAP "Menu"
+{
+	music = "NULLMUS"
+	sky1 = "SKY1"
+}
+
+gameinfo
+{
+
+   menufontcolor_title = "Sapphire"
+   menufontcolor_label = "GRAY"
+   menufontcolor_value = "GRAY"   
+   menufontcolor_action = "GRAY"
+   menufontcolor_header = "Sapphire"
+   menufontcolor_highlight = "SAPPHIRE"
+   menufontcolor_selection = "WHITE"
+   menuslidercolor = "Sapphire"
+
+}

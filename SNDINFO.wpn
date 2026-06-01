@@ -1,0 +1,163 @@
+weapons/rocketrifle	RCKETPOP
+
+weapons/rocketchamberopen	RRFLOPEN
+
+weapons/rocketchamberclose	RRFLCLSE
+
+weapons/rocketservitor	RRFLSERV
+
+$volume weapons/rocketservitor 0.5
+
+weapons/shotgunpumpdown PUMP1
+weapons/shotgunpumpup PUMP2
+
+$random weapons/axestrike	{STRIKE1 STRIKE2}
+
+STRIKE1 STRIKE1
+STRIKE2 STRIKE2
+
+$random weapons/bigswing	{BIGSWNG1 BIGSWNG2}
+
+BIGSWNG1 BIGSWNG1
+BIGSWNG2 BIGSWNG2
+
+$random weapons/hammerhit { HAMRHIT1 HAMRHIT2 HAMRHIT3}
+
+HAMRHIT1 HAMRHIT1
+HAMRHIT2 HAMRHIT2
+HAMRHIT3 HAMRHIT3
+
+weapons/hammerworld HAMRWRLD
+
+RIC1 RIC1
+RIC2 RIC2
+RIC3 RIC3
+$random Ricochet { RIC1 RIC2 RIC3 }
+
+$limit Ricochet 2
+
+weapons/autoflak AUTOFLAK
+
+weapons/flakload AUTOLOAD
+
+weapons/biggerswing	BIGSWNG3
+
+weapons/autoshotgunraise AUTOSGUP
+
+$volume weapons/autoshotgunraise 0.8
+
+$random detonator/raise {DETONUP1 DETONUP2}
+
+DETONUP1 DETONUP1
+DETONUP2 DETONUP2
+
+weapons/teslagunraise TESLAUP
+
+weapons/burstpistolraise BURSTUP
+
+weapons/bombthrow BOMBTHRO
+
+$random rattler/scream { SKELET1 SKELET2 }
+
+SKELET1 SKELET1
+SKELET2 SKELET2
+
+$random weapons/m6d {M6DF1 M6DF2 M6DF3 M6DF4 M6DF5}
+
+M6DF1 M6DF1
+M6DF2 M6DF2
+M6DF3 M6DF3
+M6DF4 M6DF4
+M6DF5 M6DF5
+
+weapons/m6draise M6DRAISE
+
+Weapons/BallistaReload   BLSTAREL
+Weapons/BallistaFlyby    BLSTAFLY
+$RollOff * 340 3066
+Weapons/BallistaFire     BLSTAFIR
+Weapons/BallistaShot     BLSTASHT
+Weapons/BallistaHit      BLSTAHIT
+
+Weapons/RailZoomIn      RLZOOMIN
+Weapons/RailZoomOut      RLZOOMOT
+
+$random weapons/schockballdeath {BUZZER1 BUZZER2 BUZZER3 BUZZER4}
+
+BUZZER1 BUZZER1
+BUZZER2 BUZZER2
+BUZZER3 BUZZER3
+BUZZER4 BUZZER4
+
+$limit weapons/plasmadeath 1
+
+$limit weapons/schockballdeath 1
+
+$random weapons/schockgewehr {SCHKFIR1 SCHKFIR2 SCHKFIR3}
+
+SCHKFIR1 SCHKFIR1
+SCHKFIR2 SCHKFIR2
+SCHKFIR3 SCHKFIR3
+
+$random weapons/stab	{CUTTING1 CUTTING2 CUTTING3 CUTTING4 CUTTING5 CUTTING6}
+
+CUTTING1 CUTTING1
+CUTTING2 CUTTING2
+CUTTING3 CUTTING3
+CUTTING4 CUTTING4
+CUTTING5 CUTTING5
+CUTTING6 CUTTING6
+
+weapons/supernailgunhd HDSNG
+
+$volume weapons/laserstart 0.7
+
+$volume weapons/laserloop 0.7
+
+$volume weapons/laserend 0.7
+
+weapons/laserstart	LASRIN
+
+weapons/laserloop	LASRLOOP
+
+weapons/laserend	LASRSTOP
+
+$random weapons/schockbeep {SHLIGHT1 SHLIGHT2 SHLIGHT3 SHLIGHT4 SHLIGHT5 SHLIGHT6}
+
+SHLIGHT1 SHLIGHT1
+SHLIGHT2 SHLIGHT2
+SHLIGHT3 SHLIGHT3
+SHLIGHT4 SHLIGHT4
+SHLIGHT5 SHLIGHT5
+SHLIGHT6 SHLIGHT6
+
+plasma/smg SHCKBALL
+
+$volume weapons/schockgewehr 0.7
+
+weapons/rifle G3FIRE
+
+weapons/minishark SHRKFIRE
+
+weapons/minisharkup SHARKUP
+
+weapons/minisharkgrab SHRKGRAB
+
+weapons/drunkmissile ROTTROKT
+
+weapons/rottexplode ROTTEXPL
+
+items/rott ROTTWEAP
+
+weapons/rottfly ROTTFLY
+
+$random fish/bounce		{ FishBnc1 FishBnc2 FishBnc3 }
+
+FishBnc1 FishBnc1
+FishBnc2 FishBnc2
+FishBnc3 FishBnc3
+
+fish/raise		FshRaise
+
+$volume fish/raise 0.5
+$volume fish/bounce 0.5

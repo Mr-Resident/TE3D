@@ -1,0 +1,62 @@
+LowerHealthCap false;
+
+StatusBar Fullscreen
+{
+	DrawSelectedInventory drawshadow(2,2), CONFONT, 230, 170, 250, 180;
+	
+	IfCvarInt TE_MugshotToggle, 1, equal
+	{
+		DrawMugshot 5, disableouch, disablepain, disablegrin, disablerampage, 0, 135;
+	}
+	DrawKeyBar 3, horizontal, reverse, auto, -10, 170;
+	DrawKeyBar 3, horizontal, reverse, auto, -10, 180, 3;
+	DrawString CONFONT, Sapphire, "HP", 8, 185, 0, alignment(left);
+	
+	IfCvarInt TE_LevelInfo, 1, equal
+	{
+		DrawString SMALLFONT, White, "K:", -16, 0;
+		DrawNumber 3, SMALLFONT, White, Kills, 4, 0;
+		DrawNumber 3, SMALLFONT, Sapphire, Monsters, 24, 0;
+		DrawString SMALLFONT, White, "S:", -16, 8;
+		DrawNumber 3, SMALLFONT, White, Secrets, 4, 8;
+		DrawNumber 3, SMALLFONT, Sapphire, TotalSecrets, 24, 8;
+		DrawString SMALLFONT, White, "I:", -16, 16;
+		DrawNumber 3, SMALLFONT, White, Items, 4, 16;
+		DrawNumber 3, SMALLFONT, Sapphire, TotalItems, 24, 16;
+	}
+	
+	IfWaterLevel 3
+	{
+		DrawBar "graphics/oxybar","graphics/oxybg",AirTime,horizontal, 120, -10;
+	}
+	
+	DrawNumber 3, BIGFONT, Pink, Health, fillzeros, alignment(left), 0, 170,0,Red,20,White,50;
+   
+	Alpha 0.7
+	{
+		DrawImage armoricon, 76, 180, center;
+	}
+   
+	DrawNumber 3, BIGFONT, White, Armor, fillzeros, alignment(left), 60, 170;
+	DrawString CONFONT, Olive, "ARMOR", 55, 185, 0, alignment(left);
+   
+	UsesAmmo
+	{
+		DrawString CONFONT, Orange, "AMMO", 305, 185, 0, alignment(Right);
+		DrawNumber 3, BIGFONT, White, Ammo1, alignment(right), 305, 170;
+		DrawNumber 3, CONFONT, DarkGray, Ammo1Capacity, alignment(right), 330, 172;
+	}
+		UsesSecondaryAmmo
+	{
+		DrawImage ammoicon1, 290, 150, center;
+		DrawNumber 3, CONFONT, White, Ammo2, alignment(right), 280, 160;
+		DrawNumber 3, CONFONT, DarkGray, Ammo2Capacity, alignment(right), 314, 160;
+		DrawString CONFONT, DarkGray, "/", 290, 160, 0, alignment(Right);
+	}
+		UsesSecondaryAmmo not
+		{
+			DrawImage ammoicon1, 290, 165, centerbottom;
+		}
+	}
+   
+}

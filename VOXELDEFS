@@ -1,0 +1,534 @@
+PSFIA = "PUMPSTAF"
+{
+	Scale = 1.0
+	Spin = 200
+}
+
+COSGA = "SPOOKYLA"
+{
+	Scale = 1.0
+	Spin = 200
+}
+
+SMGIA = "SKULLGUN"
+{
+	Scale = 1.0
+	Spin = 200
+}
+
+PRFLA = "PRFLA0"
+{
+   Scale = 1.0
+   Spin = 200
+}
+
+TSUTA = "HAZSUIT"
+{
+	Scale = 1.0
+	Spin = 200
+}
+
+SPAGA = "SPAGA0"
+{
+   Scale = 1.0
+   Spin = 200
+}
+
+LASRA = "LASERGUN"
+{
+   Scale = 1.0
+   Spin = 200
+}
+
+BSTNA = "STINGER"
+{
+	Scale = 1.0
+	Spin = 200
+}
+
+BON2A = "ARMBONUS"
+{
+	Scale = 1.0
+	Spin = 200
+}
+
+FLARC = "FLAREBOX"
+{
+	Scale = 1.0
+	Spin = 200
+}
+
+ROXYA = "DRUNK"
+{
+	Scale = 0.7
+	Spin = 200
+}
+
+SFLDA = "SFIELD"
+{
+	Scale = 1.0
+	Spin = 200
+}
+
+GCONA = "GOLDCOIN"
+{
+	Scale = 0.5
+	Spin = 200
+}
+
+RSKYA = "RUBYKEY1"
+{
+	Scale = 1.0
+	Spin = 200
+}
+
+RSKYB = "RUBYKEY2"
+{
+	Scale = 1.0
+	Spin = 200
+}
+
+RSKYC = "RUBYKEY3"
+{
+	Scale = 1.0
+	Spin = 200
+}
+
+BSKYA = "COBLKEY1"
+{
+	Scale = 1.0
+	Spin = 200
+}
+
+BSKYB = "COBLKEY2"
+{
+	Scale = 1.0
+	Spin = 200
+}
+
+BSKYC = "COBLKEY3"
+{
+	Scale = 1.0
+	Spin = 200
+}
+
+YSKYA = "GOLDKEY1"
+{
+	Scale = 1.0
+	Spin = 200
+}
+
+YSKYB = "GOLDKEY2"
+{
+	Scale = 1.0
+	Spin = 200
+}
+
+YSKYC = "GOLDKEY3"
+{
+	Scale = 1.0
+	Spin = 200
+}
+
+TESGA = "RATTLER1"
+{
+	Scale = 1.2
+	Spin = 200
+}
+
+PSBXA = "PMAGBOX"
+{
+   Scale = 1.0
+   Spin = 200
+}
+
+PILLA = "PILLS"
+{
+   Scale = 0.4
+   Spin = 200
+}
+
+RFBXA = "RMAGBOX"
+{
+   Scale = 1.0
+   Spin = 200
+}
+
+SHGRA = "SHOCK5"
+{
+   Scale = 1.0
+   Spin = 200
+}
+
+SNGGA = "SNG"
+{
+   Scale = 1.0
+   Spin = 200
+}
+
+RLGRA = "RLGUN"
+{
+	Scale = 0.7
+	Spin = 200
+}
+
+SCELA = "CELL2"
+{
+	Scale = 0.7
+	Spin = 200
+}
+
+SGRNA = "GRENADE1"
+{
+   PitchFromMomentum
+   Scale = 0.6
+}
+
+SGRNB = "GRENADE2"
+{
+   PitchFromMomentum
+   Scale = 0.6
+}
+
+STCHA = "SATCHEL2"
+{
+   Scale = 1.0
+   Spin = 200
+}
+
+BRGNA = "BURSTGUN"
+{
+	Scale = 1.0
+	Spin = 200
+}
+
+SHELA = "SHELA0"
+{
+   Scale = 1.0
+   Spin = 200
+}
+
+VESTA = "ARMOR1"
+{
+   Scale = 1.2
+   Spin = 200
+}
+
+STBXA = "RocktBox"
+{
+	Scale = 1.0
+	Spin = 200
+}
+
+VESTB = "ARMOR2"
+{
+   Scale = 1.2
+   Spin = 200
+}
+
+SBOXA = "SHELLBOX"
+{
+   Scale = 1.0
+   Spin = 200
+}
+
+QDAMA = "QUADDAM"
+{
+	Scale = 0.8
+	Spin = 200
+}
+
+CELPA = "CELLPACK"
+{
+	Scale = 1.0
+	Spin = 200
+}
+
+CELLA = "CELL"
+{
+	Scale = 1.0
+	Spin = 200
+}
+
+ROCKA = "ROCKET"
+{
+	Scale = 1.0
+	Spin = 200
+}
+
+MISLA = "ROCKETFL"
+{
+	Scale = 1.0
+	PitchFromMomentum
+}
+
+STIMA = "STIM1"
+{
+	Scale = 0.8
+	Spin = 200
+}
+
+MEDIA = "STIMKIT1"
+{
+	Scale = 1.0
+	Spin = 200
+}
+
+AUTGA = "AUTOSHGN"
+{
+	Scale = 1.0
+	Spin = 200
+}
+
+PMAGA = "PSTLMG"
+{
+	Scale = 0.75
+	Spin = 200
+}
+
+PBOXA = "BOMBBOX"
+{
+	SCALE = 1.0
+	Spin = 200
+}
+
+BMBSA = "BOMBS"
+{
+	SCALE = 1.2
+	Spin = 200
+}
+
+OBMBA = "ONEBOMB"
+{
+	SCALE = 0.75
+	Spin = 200
+}
+
+PIPBA = "GRNDBOMB"
+{
+	SCALE = 0.5
+	AngleOffset = 270.0
+}
+
+NBOXA = "NAILBOX"
+{
+	SCALE = 1.0
+	Spin = 200
+}
+
+YKEYA = "YKEY1"
+{
+	SCALE = 1.0
+	Spin = 200
+}
+
+YKEYB = "YKEY2"
+{
+	SCALE = 1.0
+	Spin = 200
+}
+
+BKEYA = "BKEY1"
+{
+	SCALE = 1.0
+	Spin = 200
+}
+
+BKEYB = "BKEY2"
+{
+	SCALE = 1.0
+	Spin = 200
+}
+
+RKEYA = "RKEY1"
+{
+	SCALE = 1.0
+	Spin = 200
+}
+
+RKEYB = "RKEY2"
+{
+	SCALE = 1.0
+	Spin = 200
+}
+
+SHOGA = "SHOCKER"
+{
+	SCALE = 1.0
+	SPIN = 200
+}
+
+FLKSG = "BONUS1"
+{
+	SCALE = 0.75
+	SPIN = 200
+}
+
+PISTA = "PISTOL1"
+{
+	Scale = 1.0
+	Spin = 200
+}
+
+CLIPA = "RIFLEMAG"
+{
+	Scale = 0.9
+	Spin = 200
+}
+
+PSTRA = "ZEUSKIT"
+{
+	Scale = 1.0
+	Spin = 200
+}
+
+AXEGA = "AXE"
+{
+	Scale = 1.0
+	Spin = 200
+	UseActorPitch
+}
+
+PINVA = "MEDAL"
+{
+	Scale = 0.8
+	Spin = 200
+}
+
+RSKUA = "EYEKEY1"
+{
+	Scale = 1.0
+	Spin = 200
+}
+
+RSKUB = "EYEKEY2"
+{
+	Scale = 1.0
+	Spin = 200
+}
+
+BSKUA = "VOIDKEY1"
+{
+	Scale = 1.0
+	Spin = 200
+}
+
+BSKUB = "VOIDKEY2"
+{
+	Scale = 1.0
+	Spin = 200
+}
+
+YSKUA = "GOLDKEY1"
+{
+	Scale = 1.0
+	Spin = 200
+}
+
+YSKUB = "GOLDKEY2"
+{
+	Scale = 1.0
+	Spin = 200
+}
+
+AMAPA = "MAP1"
+{
+	Scale = 0.7
+	Spin = 200
+}
+
+AMAPB = "MAP2"
+{
+	Scale = 0.7
+	Spin = 200
+}
+
+BKEYC = "passblue"
+{
+   Scale = 1.0
+   Spin = 200
+}
+
+YKEYC = "passy"
+{
+   Scale = 1.0
+   Spin = 200
+}
+
+RKEYC = "passred"
+{
+   Scale = 1.0
+   Spin = 200
+}
+
+BKEYD = "cardblue"
+{
+   Scale = 1.0
+   Spin = 200
+}
+
+BKEYE = "cardblu2"
+{
+   Scale = 1.0
+   Spin = 200
+}
+
+RKEYD = "cardred"
+{
+   Scale = 1.0
+   Spin = 200
+}
+
+RKEYE = "cardred2"
+{
+   Scale = 1.0
+   Spin = 200
+}
+
+YKEYD = "cardy"
+{
+   Scale = 1.0
+   Spin = 200
+}
+
+YKEYE = "cardy2"
+{
+   Scale = 1.0
+   Spin = 200
+}
+
+YSKYD = "skully"
+{
+   Scale = 1.0
+   Spin = 200
+}
+
+YSKYE = "skully2"
+{
+   Scale = 1.0
+   Spin = 200
+}
+
+RSKYD = "skullr"
+{
+   Scale = 1.0
+   Spin = 200
+}
+
+RSKYE = "skullr2"
+{
+   Scale = 1.0
+   Spin = 200
+}
+
+BSKYD = "skullb"
+{
+   Scale = 1.0
+   Spin = 200
+}
+
+BSKYE = "skullb2"
+{
+   Scale = 1.0
+   Spin = 200
+}
